@@ -1,15 +1,15 @@
-#Cognitive Materials
+# Cognitive Materials
 
 ...
 
 
-#Basic Blocks
+# Basic Blocks
 
 
 ...
 
 
-#Basic Items
+# Basic Items
 
 
 ...
