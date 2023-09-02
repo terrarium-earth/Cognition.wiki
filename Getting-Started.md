@@ -1,4 +1,6 @@
-## Cognitive Materials
+# Cognitive Materials
+
+Cognitive materials are the building blocks of all basic blocks and items 
 
 ...
 
