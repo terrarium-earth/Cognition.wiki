@@ -29,3 +29,9 @@ Cognitive amalgam can be further combined with iron to derive a strong and rigid
 
 [recipe here]
 
+### Cognitive Material Blocks
+
+Cognitive Alloy and Cognitive Crystal can be crafted into blocks for more compact storage. Aside from that, these blocks are also blast resistant, and can be used as beacon bases. 
+
+[image here]
+
