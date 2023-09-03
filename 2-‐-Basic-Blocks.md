@@ -1,5 +1,5 @@
 
-### Experience Obelisk
+## Experience Obelisk
 
 The **Experience Obelisk** is a device that lets you easily store and retrieve large amounts of XP. Every point of experience is converted into 20mB of Cognitium, which is then stored as a fluid in the obelisk's internal buffer. This fluid can be transferred to external tanks or elsewhere using fluid pipes from most mods.
 
@@ -17,8 +17,8 @@ The settings page contains options to change the radius of the XP vacuum functio
 
 [picture of obelisk settings GUI]
 
-### Experience Fountain
+## Experience Fountain
 
-### Precision Dispeller
+## Precision Dispeller
 
 
