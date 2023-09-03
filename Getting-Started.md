@@ -29,18 +29,3 @@ Cognitive amalgam can be further combined with iron to derive a strong and rigid
 
 [recipe here]
 
-...
-
-# Basic Blocks
-
-## smol header
-
-### smallest header
-normal text
-...
-
-
-# Basic Items
-
-
-...
