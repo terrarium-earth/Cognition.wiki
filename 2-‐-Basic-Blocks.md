@@ -19,6 +19,18 @@ The settings page contains options to change the radius of the XP vacuum functio
 
 ## Experience Fountain
 
+The **Experience Fountain** is a device that dispenses experience orbs when bound to a nearby obelisk by means of a (link)Staff of Attunement. The fountain will deduct experience from the bound obelisk as it does so. The fountain has four modes of operation:
+- Slow (4 xp / second)
+- Moderate (40 xp / second)
+- Fast (400 xp / second)
+- Hyperspeed (10000 xp / second)
+
+These modes can by cycled by right-clicking the fountain.
+
+The fountain is activated by a neighboring redstone signal. It is also activated by a player standing on it in the presence or absence of a redstone signal. 
+
+Lastly, the fountain also acts as an interface by which 
+
 ## Precision Dispeller
 
 
