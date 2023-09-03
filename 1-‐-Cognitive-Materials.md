@@ -11,7 +11,7 @@ and more!
 
 ### Cognitive Flux
 
-Long ago, it was discovered that a strange amalgamation of soul sand, nether quartz, and lapis lazuli, bound together by a matrix of clay, had strange properties conducive to harnessing experience in its raw form. To make this so called '**cognitive flux**', simply craft the ingredients together as follows:
+Long ago, it was discovered that a strange amalgamation of soul sand, nether quartz, and lapis lazuli, bound together by a matrix of clay, had peculiar properties conducive to harnessing experience in its raw form. To make this so called '**cognitive flux**', simply craft the ingredients together as follows:
 
 [recipe here]
 
