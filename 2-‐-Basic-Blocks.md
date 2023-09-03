@@ -27,10 +27,19 @@ The **Experience Fountain** is a device that dispenses experience orbs when boun
 
 These modes can by cycled by right-clicking the fountain.
 
+[picture of fountain]
+
 The fountain is activated by a neighboring redstone signal. It is also activated by a player standing on it in the presence or absence of a redstone signal. 
 
 Lastly, the fountain also provides players with an easy way to obtain Cognitium Buckets or Bottles o' Enchanting. Simply right-click a fountain with an empty bucket or an empty bottle to fill it up (provided the bound obelisk has enough Cognitium). 
 
 ## Precision Dispeller
+
+The precision dispeller is a specialized piece of machinery that allows you to selectively remove enchantments from an item. It also returns more XP per enchantment than a vanilla grindstone, and can even remove curses for an XP cost. To obtain one, right click a grindstone with an **Astute Artifact**, and it will be transformed into a dispeller.
+
+[picture of dispeller]
+
+[picture of dispeller GUI]
+
 
 
