@@ -1,6 +1,12 @@
 # Cognitive Materials
 
-Cognitive materials are the backbone of all things experience manipulation, and making some basic ones are your first step in your quest to harness **Cognitium** - a vibrant green fluid best described as knowledge itself as a corporeal construct. Converting experience into cognitium allows you to store it in large quantities, use it as a high-density fuel to power all kinds of magical machinery, and even infuse it into mundane materials to give them otherwordly properties. 
+Cognitive materials are the backbone of all things experience manipulation, and making some basic ones are your first step in your quest to harness **Cognitium** - a vibrant green fluid best described as knowledge itself as a corporeal construct. 
+
+Converting experience into cognitium allows you to 
+- Store it in large quantities
+- Use it as a high-density fuel to power all kinds of magical machinery
+- Infuse it into mundane materials to give them otherwordly properties
+and more!
 
 ### Cognitive Flux
 
