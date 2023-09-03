@@ -9,19 +9,19 @@ and more!
 
 ***
 
-### Cognitive Flux
+## Cognitive Flux
 
 Long ago, it was discovered that a strange amalgamation of soul sand, nether quartz, and lapis lazuli, bound together by a matrix of clay, had peculiar properties conducive to harnessing experience in its raw form. To make this so called '**cognitive flux**', simply craft the ingredients together as follows:
 
 [recipe here]
 
-### Cognitive Amalgam
+## Cognitive Amalgam
 
 Cognitive flux, by itself, is a loose and crumbly substance, and not much use for anything. However, it may be fired in a furnace to produce **cognitive amalgam**, a much more durable and useful material. 
 
 [recipe here]
 
-### Cognitive Alloy and Cognitive Crystal 
+## Cognitive Alloy and Cognitive Crystal 
 
 Cognitive amalgam can be further combined with iron to derive a strong and rigid alloy well-suited for manufacturing machines, or with emerald, to produce crystals remarkably suited for transmitting and receiving cognitium without the need of wires or pipes.
 
@@ -29,7 +29,7 @@ Cognitive amalgam can be further combined with iron to derive a strong and rigid
 
 [recipe here]
 
-### Cognitive Material Blocks
+## Cognitive Material Blocks
 
 Cognitive Alloy and Cognitive Crystal can be crafted into blocks for more compact storage. Aside from that, these blocks are also blast resistant, and can be used as beacon bases. 
 
