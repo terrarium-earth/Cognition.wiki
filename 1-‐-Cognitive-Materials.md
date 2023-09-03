@@ -1,4 +1,4 @@
-Cognitive materials are the backbone of all things experience manipulation, and making some basic ones are your first step in your quest to harness **Cognitium** - a vibrant green fluid best described as knowledge itself as a corporeal construct. 
+Cognitive materials are the backbone of all things experience manipulation, and making some basic ones are your first step in your quest to harness **Cognitium** - a vibrant green fluid best described as knowledge itself given corporeal form.
 
 Converting experience into cognitium allows you to:
 - Store it in large quantities
