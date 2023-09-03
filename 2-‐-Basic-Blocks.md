@@ -5,10 +5,13 @@ The **Experience Obelisk** is a device that lets you easily store and retrieve l
 
 [picture of obelisk block]
 
-Upon right-clicking the block, you are presented. 
+Upon right-clicking the block, you are presented with the following 6 options to store of retrieve XP. Since minecraft XP does not work in a linear fashion, with each level being worth more the higher they get, all XP values are from the _players' perspective_. That is to say, if you had 30 levels and chose to store 10 in the obelisk, you would be left with 20 levels, but the obelisk GUI would read 24 levels. 
 
-[picture of obelisk GUIs]
+[picture of obelisk main GUI]
 
+
+
+[picture of obelisk settings GUI]
 
 
 ### Experience Fountain
