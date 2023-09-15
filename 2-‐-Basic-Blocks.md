@@ -41,5 +41,5 @@ The **precision dispeller** is a specialized piece of machinery that allows you 
 
 [picture of dispeller GUI]
 
-
+The XP returns and XP cost are shown in points, as well as _base levels_. Unlike vanilla enchantment tables, base levels are absolute and _do not scale_ with however much XP is on your person. So if you were to have 50 levels on your person, and remove a curse with a base level cost of 30, you would be left with around 44 levels. This is intentional and not a bug. 
 
