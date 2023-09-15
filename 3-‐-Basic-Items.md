@@ -1,4 +1,6 @@
-text doko
+## Cognitive Toolset
+
+On top of being more durable than iron, you find that tools made of Cognitive Alloy are more comfortable to wield - affording you an extra block of reach distance.
 
 ## Staff of Attunement
 
