@@ -2,6 +2,8 @@
 
 On top of being more durable than iron, you find that tools made of Cognitive Alloy are more comfortable to wield - affording you an extra block of reach distance.
 
+These are crafted exactly the same way you would any other toolset.
+
 ## Staff of Attunement
 
 The **Staff of Attunement** is a handheld device used for binding XP-consuming blocks to a nearby Experience Obelisk. As XP-consuming blocks don't have an internal fluid container of their own (i.e. you can't deliver XP to them with pipes), this is essential for their operation. Currently, this system is only used by the Experience Fountain, but more such blocks will be added in the future. 
