@@ -10,7 +10,7 @@ The **Staff of Attunement** is a handheld device used for binding XP-consuming b
 
 [picture]
 
-Shift-right-click (SRC) an obelisk with a Staff of Attunement in order to save its location to the staff. Afterwards, any XP-consuming block that you SRC with the staff will be bound to the saved obelisk. SRC the block again to remove its binding. Similarly, you can also SRC a bound obelisk to make the staff forget its location. 
+Shift-right-click (SRC) an obelisk with a Staff of Attunement in order to save its location to the staff. Afterwards, any XP-consuming block that you SRC with the staff will be bound to the saved obelisk. SRC the block again to remove its binding. Similarly, you can also SRC the bound obelisk again to make the staff forget its location. 
 
 This binding interaction has a maximum range of 32 blocks. 
 
