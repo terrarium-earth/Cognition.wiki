@@ -35,7 +35,8 @@ Lastly, the fountain also provides players with an easy way to obtain Cognitium 
 
 ## Precision Dispeller
 
-The **precision dispeller** is a specialized piece of machinery that allows you to selectively remove enchantments from an item. It also returns more XP per enchantment than a vanilla grindstone, and can even remove curses for an XP cost. To obtain one, combine a grindstone with an **astute artifact** in a smithing table.
+The **precision dispeller** is a specialized piece of machinery that allows you to selectively remove enchantments from an item. It also returns more XP per enchantment than a vanilla grindstone, and can even remove curses for an XP cost. To obtain one, combine a grindstone with an **Astute 
+Artifact** in a smithing table.
 
 [picture of dispeller]
 
