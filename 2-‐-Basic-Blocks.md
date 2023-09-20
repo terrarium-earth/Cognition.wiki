@@ -31,7 +31,7 @@ These modes can by cycled by right-clicking the fountain.
 
 The fountain is activated by a neighboring redstone signal. It is also activated by a player standing on it in the presence or absence of a redstone signal. 
 
-Lastly, the fountain also acts as an input-output interface for the fluid-containing items, and provides players with an easy way to obtain Cognitium Buckets or Bottles o' Enchanting. Provided the bound obelisk has enough Cognitium, simply right-click a fountain with an empty bucket or an empty bottle to fill it up.
+Lastly, the fountain also provides players with an easy way to obtain Cognitium Buckets or Bottles o' Enchanting. Provided the bound obelisk has enough Cognitium, simply right-click a fountain with an empty bucket or an empty bottle to fill it up. Similarly, full buckets and bottles can be emptied into the fountain in much the same way.
 
 ## Precision Dispeller
 
