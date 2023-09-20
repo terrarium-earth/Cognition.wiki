@@ -13,7 +13,7 @@ Upon right-clicking the block, you are presented with the following 6 options to
 
 [picture of obelisk main GUI]
 
-The settings page contains options to modify the radius of the XP vacuum functionality, as well as an option for redstone control. If redstone is set to **Enabled**, the vacuum function will only activate when the obelisk has a neighboring redstone signal. 
+The settings page contains options to modify the radius of the XP vacuum functionality, as well as an option for redstone sensitivity. If redstone is set to **Enabled**, the vacuum function will only activate when the obelisk has a neighboring redstone signal. 
 
 [picture of obelisk settings GUI]
 
