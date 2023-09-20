@@ -7,7 +7,7 @@ By default, each obelisk can store 10^8 mB of Cognitium — which translates to 
 
 The obelisk also has a passive XP-vacuum function which is active by default. The obelisk will vacuum up all experience orbs in a 2.5-block radius, adding them to its internal buffer. This behavior can be adjusted in the settings page.
 
-[picture of obelisk block]
+![](https://cdn.discordapp.com/attachments/942006560148848653/1154037208324513802/Experience_Obelisk.gif)
 
 Upon right-clicking the block, you are presented with the following 6 options to store or retrieve XP. Since minecraft XP does not work in a linear fashion, with each level being worth more the higher they get, all XP values are from the _players' perspective_. That is to say, if you had 30 levels and chose to store 10 in the obelisk, you would be left with 20 levels, but the obelisk GUI would read 24 levels. 
 
@@ -38,7 +38,7 @@ Lastly, the fountain also provides players with an easy way to obtain Cognitium 
 The **precision dispeller** is a specialized piece of machinery that allows you to selectively remove enchantments from an item. It also returns more XP per enchantment than a vanilla grindstone, and can even remove curses for an XP cost. To obtain one, combine a grindstone with an **Astute 
 Artifact** in a smithing table.
 
-[picture of dispeller]
+![](https://cdn.discordapp.com/attachments/942006560148848653/1154037193283731577/Precision_Dispeller.gif)
 
 [picture of dispeller GUI]
 
