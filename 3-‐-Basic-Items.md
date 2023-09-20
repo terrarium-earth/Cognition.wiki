@@ -21,3 +21,7 @@ The **Enlightened Amulet** is an item that, when active, vacuums up all XP orbs 
 [picture]
 
 The range of the amulet can be edited in the config file. 
+
+## Astute Artifact
+
+The **Astute Artifact** is an item used to convert vanilla blocks into upgraded versions. To do this, the vanilla block is combined with an astute artifact in a smithing table. Currently it is only used to craft the Precision Dispeller; however, more upgraded items will be coming soon!
