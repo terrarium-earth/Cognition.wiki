@@ -1,12 +1,12 @@
 
 ## Experience Obelisk
-
+![](https://cdn.discordapp.com/attachments/942006560148848653/1154037208324513802/Experience_Obelisk.gif)
 The **Experience Obelisk** is a device that lets you easily store and retrieve large amounts of XP. Every point of experience is converted into 20mB of Cognitium, which is then stored as a fluid in the obelisk's internal buffer. This fluid can be transferred to external tanks or elsewhere using fluid pipes from most mods.
 
 By default, each obelisk can store 10^8 mB of Cognitium — which translates to just over 1072 levels. The storage space of the obelisk can be adjusted in the config file.
 
 The obelisk also has a passive XP-vacuum function which is active by default. The obelisk will vacuum up all experience orbs in a 2.5-block radius, adding them to its internal buffer. This behavior can be adjusted in the settings page.
-![](https://cdn.discordapp.com/attachments/942006560148848653/1154037208324513802/Experience_Obelisk.gif)
+
 Upon right-clicking the block, you are presented with the following 6 options to store or retrieve XP. Since minecraft XP does not work in a linear fashion, with each level being worth more the higher they get, all XP values are from the _players' perspective_. That is to say, if you had 30 levels and chose to store 10 in the obelisk, you would be left with 20 levels, but the obelisk GUI would read 24 levels. 
 
 [picture of obelisk main GUI]
@@ -32,10 +32,10 @@ The fountain is activated by a neighboring redstone signal. It is also activated
 Lastly, the fountain also provides players with an easy way to obtain Cognitium Buckets or Bottles o' Enchanting. Provided the bound obelisk has enough Cognitium, simply right-click a fountain with an empty bucket or an empty bottle to fill it up. Similarly, full buckets and bottles can be emptied into the fountain in much the same way.
 
 ## Precision Dispeller
-
+![](https://cdn.discordapp.com/attachments/942006560148848653/1154037193283731577/Precision_Dispeller.gif)
 The **precision dispeller** is a specialized piece of machinery that allows you to selectively remove enchantments from an item. It also returns more XP per enchantment than a vanilla grindstone, and can even remove curses for an XP cost. To obtain one, combine a grindstone with an **Astute 
 Artifact** in a smithing table.
-![](https://cdn.discordapp.com/attachments/942006560148848653/1154037193283731577/Precision_Dispeller.gif)
+
 [picture of dispeller GUI]
 
 The XP returns and XP cost are shown in points, as well as _base levels_. Base levels are absolute and _do not scale_ with however much XP is on your person. So if you were to have 50 levels on your person, and remove a curse with a base level cost of 30, you would be left with around 44 levels. This is intentional and not a bug. 
