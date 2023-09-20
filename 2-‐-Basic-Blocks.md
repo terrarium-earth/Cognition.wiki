@@ -1,7 +1,9 @@
 
 ## Experience Obelisk
-![](https://cdn.discordapp.com/attachments/942006560148848653/1154037208324513802/Experience_Obelisk.gif)
+
 The **Experience Obelisk** is a device that lets you easily store and retrieve large amounts of XP. Every point of experience is converted into 20mB of Cognitium, which is then stored as a fluid in the obelisk's internal buffer. This fluid can be transferred to external tanks or elsewhere using fluid pipes from most mods.
+
+![](https://cdn.discordapp.com/attachments/942006560148848653/1154039886001733767/Experience_Obelisk2.gif)
 
 By default, each obelisk can store 10^8 mB of Cognitium — which translates to just over 1072 levels. The storage space of the obelisk can be adjusted in the config file.
 
@@ -32,9 +34,11 @@ The fountain is activated by a neighboring redstone signal. It is also activated
 Lastly, the fountain also provides players with an easy way to obtain Cognitium Buckets or Bottles o' Enchanting. Provided the bound obelisk has enough Cognitium, simply right-click a fountain with an empty bucket or an empty bottle to fill it up. Similarly, full buckets and bottles can be emptied into the fountain in much the same way.
 
 ## Precision Dispeller
-![](https://cdn.discordapp.com/attachments/942006560148848653/1154037193283731577/Precision_Dispeller.gif)
+
 The **precision dispeller** is a specialized piece of machinery that allows you to selectively remove enchantments from an item. It also returns more XP per enchantment than a vanilla grindstone, and can even remove curses for an XP cost. To obtain one, combine a grindstone with an **Astute 
 Artifact** in a smithing table.
+
+![](https://cdn.discordapp.com/attachments/942006560148848653/1154039892951703623/Precision_Dispeller2.gif)
 
 [picture of dispeller GUI]
 
