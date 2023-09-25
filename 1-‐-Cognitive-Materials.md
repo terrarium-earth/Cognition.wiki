@@ -19,7 +19,7 @@ Long ago, it was discovered that a strange amalgamation of soul sand, nether qua
 
 ## Cognitive Amalgam
 
-Cognitive flux, by itself, is a loose and crumbly substance, and not much use for anything. However, it may be fired in a furnace to produce **cognitive amalgam**, a much more durable and useful material. 
+Cognitive flux, by itself, is a loose and crumbly substance, and not much use for anything. However, it may be fired in a furnace or blast furnace to produce **cognitive amalgam**, a much more durable and useful material. 
 
 ![](https://cdn.discordapp.com/attachments/942006560148848653/1152182977539874866/crafting-grid1.png)
 
