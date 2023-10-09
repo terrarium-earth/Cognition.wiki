@@ -9,7 +9,7 @@ By default, each obelisk can store 10^8 mB of Cognitium — which translates to 
 
 The obelisk also has a passive XP-vacuum function which is active by default. The obelisk will vacuum up all experience orbs in a 2.5-block radius, adding them to its internal buffer. This behavior can be adjusted in the settings page.
 
-Upon right-clicking the block, you are presented with the following 6 options to store or retrieve XP. Since minecraft XP does not work in a linear fashion, with each level being worth more the higher they get, all XP values are from the _players' perspective_. That is to say, if you had 30 levels and chose to store 10 in the obelisk, you would be left with 20 levels, but the obelisk GUI would read 24 levels. 
+Upon right-clicking the block, you are presented with the following 6 options to store or retrieve XP. Since minecraft XP does not work in a linear fashion, with each level being worth more the higher they get, all XP values are from the _players' perspective_. That is to say, if you had 30 levels and chose to store 10 in the obelisk, you would be left with 20 levels, but the obelisk GUI would read 24 levels - since each individual level is worth more the higher you go. 
 
 [picture of obelisk main GUI]
 
