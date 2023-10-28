@@ -19,7 +19,7 @@ The settings page contains options to modify the radius of the XP vacuum functio
 
 ## Experience Fountain
 
-The **Experience Fountain** is a device that dispenses experience orbs when bound to a nearby obelisk by means of a [Staff of Attunement](https://github.com/terrarium-earth/Experience-Obelisk/wiki/3-%E2%80%90-Basic-Items#staff-of-attunement). The fountain will deduct experience from the bound obelisk as it does so. The fountain has four modes of operation:
+The **Experience Fountain** is a device that dispenses experience orbs. This device needs to be bound to a nearby obelisk by means of a [Staff of Attunement](https://github.com/terrarium-earth/Experience-Obelisk/wiki/3-%E2%80%90-Basic-Items#staff-of-attunement) in order to function. The fountain will deduct experience from the bound obelisk as it does so. The fountain has four modes of operation:
 - Slow (4 xp / second)
 - Moderate (40 xp / second)
 - Fast (400 xp / second)
