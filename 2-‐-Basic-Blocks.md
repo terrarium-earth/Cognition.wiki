@@ -40,7 +40,7 @@ Artifact** in a smithing table.
 
 ![](https://cdn.discordapp.com/attachments/942006560148848653/1154039892951703623/Precision_Dispeller2.gif)
 
-[picture of dispeller GUI]
+![picture of dispeller GUI](https://cdn.discordapp.com/attachments/942006560148848653/1174036461482422424/image.png?ex=656621a8&is=6553aca8&hm=d83a6aa7be0e178053b28e16e3d40d53e3e6f6dea2eae065624f40b57d2de3d6&)
 
 The XP returns and XP cost are shown in points, as well as _base levels_. These refer to the amount of XP points you would have if you had exactly 30 xp levels on your person. Base levels are absolute and _do not scale_ with however much XP is on your person. So if you were to have 50 levels on your person, and remove a curse with a base level cost of 30, you would be left with around 44 levels. This is intentional and not a bug. 
 
