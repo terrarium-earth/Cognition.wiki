@@ -11,11 +11,11 @@ The obelisk also has a passive XP-vacuum function which is active by default. Th
 
 Upon right-clicking the block, you are presented with the following 6 options to store or retrieve XP. Since minecraft XP does not work in a linear fashion, with each level being worth more the higher they get, all XP values are from the _players' perspective_. That is to say, if you had 30 levels and chose to store 10 in the obelisk, you would be left with 20 levels, but the obelisk GUI would read 24 levels - since each individual level is worth more the higher you go. 
 
-[picture of obelisk main GUI]
+![picture of obelisk main GUI](https://cdn.discordapp.com/attachments/942006560148848653/1116901820569239562/main_page.png?ex=65614de1&is=654ed8e1&hm=d2092a8666832cfaad6c074b05391fa9957b1b61662575bb9078f49a1d9b9110&)
 
 The settings page contains options to modify the radius of the XP vacuum functionality, as well as an option for redstone sensitivity. If redstone is set to **Enabled**, the vacuum function will only activate when the obelisk has a neighboring redstone signal. 
 
-[picture of obelisk settings GUI]
+![picture of obelisk settings GUI](https://cdn.discordapp.com/attachments/942006560148848653/1116901820829278279/settings.png?ex=65614de1&is=654ed8e1&hm=30df737b66e0494f97b30d671e25fff655039f1d44c65143ca10eaf90bc533ad&)
 
 ## Experience Fountain
 
@@ -27,7 +27,7 @@ The **Experience Fountain** is a device that dispenses experience orbs. This dev
 
 These modes can by cycled by right-clicking the fountain.
 
-![](https://cdn.discordapp.com/attachments/942006560148848653/1174024405366607892/experience_fountain_experimental.gif?ex=6566166e&is=6553a16e&hm=e1aba2d7925312ee9e44266f782c5f0800b23cf8f5ad3a18d5fb71b3b5b0d9b3&)
+![fountain picture](https://cdn.discordapp.com/attachments/942006560148848653/1174024405366607892/experience_fountain_experimental.gif?ex=6566166e&is=6553a16e&hm=e1aba2d7925312ee9e44266f782c5f0800b23cf8f5ad3a18d5fb71b3b5b0d9b3&)
 
 The fountain is activated by a neighboring redstone signal. It is also activated by a player standing on it in the absence of a redstone signal. 
 
