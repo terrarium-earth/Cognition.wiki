@@ -27,7 +27,7 @@ The **Experience Fountain** is a device that dispenses experience orbs. This dev
 
 These modes can by cycled by right-clicking the fountain.
 
-[picture of fountain]
+![](https://cdn.discordapp.com/attachments/942006560148848653/1174024405366607892/experience_fountain_experimental.gif?ex=6566166e&is=6553a16e&hm=e1aba2d7925312ee9e44266f782c5f0800b23cf8f5ad3a18d5fb71b3b5b0d9b3&)
 
 The fountain is activated by a neighboring redstone signal. It is also activated by a player standing on it in the absence of a redstone signal. 
 
