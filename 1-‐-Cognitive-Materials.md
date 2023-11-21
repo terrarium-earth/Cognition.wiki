@@ -15,7 +15,7 @@ Long ago, it was discovered that a strange amalgamation of soul sand, nether qua
 
 ![](https://cdn.discordapp.com/attachments/942006560148848653/1176568339116609649/crafting-grid.png?ex=656f57a7&is=655ce2a7&hm=6e0beca0ce9ea2fa35997d2e6bdd0028cdaa6679f393c8082ca6380a4bb67715&)
 
-(Shapeless)
+This recipe is shapeless, which is to say, you can put each of the ingredients at any spot and at any order.
 
 ## Cognitive Amalgam
 
