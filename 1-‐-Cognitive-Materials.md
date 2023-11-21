@@ -37,3 +37,7 @@ Cognitive Alloy and Cognitive Crystal can be crafted into blocks for more compac
 
 [image here]
 
+## Assemblages
+
+Assemblages act like circuit boards except they run on cognitium instead of electricity. They are essential in creating complex devices. 
+
