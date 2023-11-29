@@ -18,7 +18,7 @@ This binding interaction has a maximum range of 32 blocks; however, long-range w
 
 ## Enlightened Amulet
 
-The **Enlightened Amulet** is an item that, when active, vacuums up all XP orbs in a 6 block radius into single orb at the player's position. The amulet can be activated and inactivated by SRCing while it is in your hand. Additionally, the amulet can be worn in the necklace slot if Curios API is installed. 
+The **Enlightened Amulet** is an item that, when active, vacuums up all XP orbs in a 6 block radius and combines them into single orb at the player's position. The amulet can be activated and inactivated by SRCing while it is in your hand. Additionally, the amulet can be worn in the necklace slot if Curios API is installed. 
 
 ![](https://cdn.discordapp.com/attachments/942006560148848653/1176566500413411378/amulet_large.png?ex=656f55f1&is=655ce0f1&hm=adf177e03dbb784647138205e3f76b871723f0471312f3e4be41067e88a908f9&)
 
