@@ -39,3 +39,5 @@ Cognitive Alloy and Cognitive Crystal can be crafted into blocks for more compac
 
 Assemblages act like circuit boards except they run on cognitium instead of electricity. They are essential in creating complex devices, like the obelisk, fountain and dispeller. 
 
+![](https://cdn.discordapp.com/attachments/942006560148848653/1179452515981463582/crafting-grid1.png?ex=6579d5c0&is=656760c0&hm=cd7e5dbc170af90cfad84b26802089e585a7db9d7a5a4534f7c9ebe3efdfbf4d&)
+
