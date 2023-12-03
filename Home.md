@@ -4,7 +4,7 @@
 
 Cognition requires [geckolib 3](https://modrinth.com/mod/geckolib) for 1.18.2 and 1.19.2 versions, and [geckolib 4](https://modrinth.com/mod/geckolib/version/4.2.1) for 1.20.1. You may also want to install [Curios API](https://modrinth.com/mod/curios); this is an optional dependency that allows you to wear items from this mod in Curios slots. 
 
-For backward compatibility, the **mod id remains "experienceobelisk"**, which is to say, should you need to obtain the IDs for anything in the game, they will be in the format "experienceobelisk:item_or_block_name" 
+For backward compatibility, the **mod id remains "experienceobelisk"**, which is to say, should you need to obtain the IDs for anything in the game, they will be in the format "experienceobelisk:item_or_block_id" 
 
 Please note that this wiki assumes you have JEI or some other recipe viewer installed. Crafting recipes will not be provided for every block or item added by the mod. 
 
