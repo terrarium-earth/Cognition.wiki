@@ -45,5 +45,5 @@ The XP returns and XP cost are shown in points, as well as _base levels_, or the
 
 ![picture of dispeller GUI](https://cdn.discordapp.com/attachments/942006560148848653/1175032362728443944/image.png?ex=6569c12a&is=65574c2a&hm=da896d729c07577f02967cbebbffd7476f1a6e84002d841a8f3e316210847094&)
 
-
+In coming updates, the precision dispeller will be bindable to a nearby obelisk. Doing so will prioritize the obelisk's internal reservoir for generating and deducting XP.
 
