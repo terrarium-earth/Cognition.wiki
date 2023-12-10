@@ -3,7 +3,9 @@
 
 The **Experience Obelisk** is a device that lets you easily store and retrieve large amounts of XP. Every point of experience is converted into 20mB of Cognitium, which is then stored as a fluid in the obelisk's internal buffer. This fluid can be transferred to external tanks or elsewhere using fluid pipes from most mods.
 
-Fluids from other mods tagged "forge:experience" that are added to the whitelist in the config file can also be piped into the obelisk, upon which they will automatically be converted into Cognitium. Do note that this is **irreversible** as the mod does not provide a way to directly convert Cognitium back to other modded fluids. A possible workaround could be using the Experience Fountain to convert Cognitium into experience orbs, then by using a modded block with an XP-absorbing function to return you the desired fluid.
+Fluids from other mods tagged "forge:experience" that are added to the whitelist in the config file can also be piped into the obelisk, upon which they will automatically be converted into Cognitium. Do note that this is **irreversible** as the mod does not provide a way to directly convert Cognitium back to other modded fluids. 
+
+That said, a possible workaround could be using the Experience Fountain to convert Cognitium into experience orbs, then by using a modded block with an XP-absorbing function to return you the desired fluid.
 
 ![](https://cdn.discordapp.com/attachments/942006560148848653/1154039886001733767/Experience_Obelisk2.gif)
 
