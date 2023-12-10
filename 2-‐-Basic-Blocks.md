@@ -3,19 +3,19 @@
 
 The **Experience Obelisk** is a device that lets you easily store and retrieve large amounts of XP. Every point of experience is converted into 20mB of Cognitium, which is then stored as a fluid in the obelisk's internal buffer. This fluid can be transferred to external tanks or elsewhere using fluid pipes from most mods.
 
-Fluids from other mods tagged "forge:experience" that are added to the whitelist in the config file can also be piped into the obelisk, upon which they will automatically be converted into Cognitium. Do note that this mod does not provide a way to convert Cognitium back to other modded fluids, with the possible exception of using the experience fountain to convert them into experience orbs. 
+Fluids from other mods tagged "forge:experience" that are added to the whitelist in the config file can also be piped into the obelisk, upon which they will automatically be converted into Cognitium. Do note that this is **irreversible** as the mod does not provide a way to directly convert Cognitium back to other modded fluids. A possible workaround could be using the Experience Fountain to convert Cognitium into experience orbs, then by using a modded block with an XP-absorbing function to return you the desired fluid.
 
 ![](https://cdn.discordapp.com/attachments/942006560148848653/1154039886001733767/Experience_Obelisk2.gif)
 
 By default, each obelisk can store 10^8 mB of Cognitium — which translates to just over 1072 levels. The storage space of the obelisk can be adjusted in the config file.
 
-The obelisk also has a passive XP-vacuum function which is active by default. The obelisk will vacuum up all experience orbs in a set radius, adding them to its internal buffer. This behavior can be adjusted in the settings page.
+The obelisk also has a passive XP-vacuum function which is active by default. The obelisk will vacuum up all experience orbs in a set radius, adding them to its internal storage. This behavior can be adjusted in the settings page.
 
 Upon right-clicking the block, you are presented with the following 6 options to store or retrieve XP. Since minecraft XP does not work in a linear fashion, with each level being worth more the higher they get, all XP values are from the _players' perspective_. That is to say, if you had 30 levels and chose to store 10 in an empty obelisk, you would be left with 20 levels, but the obelisk GUI would read 24 levels - since each individual level is worth more the higher you go. 
 
 ![picture of obelisk main GUI](https://cdn.discordapp.com/attachments/942006560148848653/1116901820569239562/main_page.png?ex=65614de1&is=654ed8e1&hm=d2092a8666832cfaad6c074b05391fa9957b1b61662575bb9078f49a1d9b9110&)
 
-The settings page contains options to modify the radius of the XP vacuum functionality, as well as an option for redstone sensitivity. If redstone is set to **Enabled**, the vacuum function will only activate when the obelisk has a neighboring redstone signal. 
+The settings page contains options to modify the radius of the XP orb vacuum functionality, as well as an option for redstone sensitivity. If redstone is set to **Enabled**, the vacuum function will only activate when the obelisk has a neighboring redstone signal. 
 
 ![picture of obelisk settings GUI](https://cdn.discordapp.com/attachments/942006560148848653/1116901820829278279/settings.png?ex=65614de1&is=654ed8e1&hm=30df737b66e0494f97b30d671e25fff655039f1d44c65143ca10eaf90bc533ad&)
 
@@ -33,11 +33,11 @@ These modes can by cycled by right-clicking the fountain.
 
 The fountain is activated by a neighboring redstone signal. It is also activated by a player standing on it in the absence of a redstone signal. 
 
-Lastly, the fountain also provides players with an easy way to obtain Cognitium Buckets or Bottles o' Enchanting. Provided the bound obelisk has enough Cognitium, simply right-click a fountain with an empty bucket or an empty bottle to fill it up. Similarly, full buckets and bottles can be emptied into the fountain to fill up its bound obelisk. This behavior works with all modded items (modded buckets, tanks with a bucket function) that extend the forge fluid capability. 
+Lastly, the fountain also provides players with an easy way to obtain Cognitium Buckets or Bottles o' Enchanting. Provided the bound obelisk has enough Cognitium, right-click a fountain with an empty bucket or an empty bottle to get a Bucket of Cognitium or a Bottle o' Enchanting. Similarly, full buckets and bottles can be emptied into the fountain to fill up its bound obelisk. This behavior works with all modded items (modded buckets, tanks with a bucket function) that extend the forge fluid capability. 
 
 ## Precision Dispeller
 
-The **precision dispeller** is a specialized piece of machinery that allows you to selectively remove enchantments from an item. It also returns slightly more XP than a vanilla grindstone, and can even remove curses for an XP cost. 
+The **precision dispeller** is a specialized piece of machinery that allows you to selectively remove enchantments you don't want from an item, and remove curses for an XP cost. It also returns slightly more XP than a vanilla grindstone. 
 
 ![](https://cdn.discordapp.com/attachments/942006560148848653/1154039892951703623/Precision_Dispeller2.gif)
 
