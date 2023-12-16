@@ -1,29 +1,29 @@
 
 ## Experience Obelisk
 
-The **Experience Obelisk** is a device that lets you easily store and retrieve large amounts of XP. Every point of experience is converted into 20mB of Cognitium, which is then stored as a fluid in the obelisk's internal buffer. This fluid can be transferred to external tanks or elsewhere using fluid pipes from most mods.
+The **Experience Obelisk** is a device that lets you easily store and retrieve large amounts of XP. Every point of experience is converted into 20mB of Cognitium, which is then stored as a fluid in the Obelisk's internal reservoir. This fluid can be transferred to external tanks or elsewhere using fluid pipes from most mods.
 
-Fluids from other mods tagged "forge:experience" that are added to the whitelist in the config file can also be piped into the obelisk, upon which they will automatically be converted into Cognitium. Do note that this is **irreversible** as the mod does not provide a way to directly convert Cognitium back to other modded fluids. 
+Fluids from other mods tagged "forge:experience" that are added to the whitelist in the config file can also be piped into the Obelisk, upon which they will automatically be converted into Cognitium. Do note that this is **irreversible** as the mod does not provide a way to directly convert Cognitium back to other modded fluids. 
 
-That said, a possible workaround could be using the Experience Fountain to convert Cognitium into experience orbs, then by using a modded block with an XP-absorbing function to return you the desired fluid.
+That said, you could use the Experience Fountain to convert Cognitium into experience orbs, then use a modded block with an XP-absorbing function to return you the desired fluid.
 
 ![](https://cdn.discordapp.com/attachments/942006560148848653/1154039886001733767/Experience_Obelisk2.gif)
 
-By default, each obelisk can store 10^8 mB of Cognitium — which translates to just over 1072 levels. The storage space of the obelisk can be adjusted in the config file.
+By default, each Obelisk can store 10^8 mB of Cognitium — which translates to just over 1072 levels. The storage space of the Obelisk can be adjusted in the config file.
 
-The obelisk also has a passive XP-vacuum function which is active by default. The obelisk will vacuum up all experience orbs in a set radius, adding them to its internal storage. This behavior can be adjusted in the settings page.
+The Obelisk also has a passive XP-vacuum function which is active by default. The Obelisk will vacuum up all experience orbs in a set radius, adding them to its internal storage. This behavior can be adjusted in the settings page.
 
-Upon right-clicking the block, you are presented with the following 6 options to store or retrieve XP. Since minecraft XP does not work in a linear fashion, with each level being worth more the higher they get, all XP values are from the _players' perspective_. That is to say, if you had 30 levels and chose to store 10 in an empty obelisk, you would be left with 20 levels, but the obelisk GUI would read 24 levels - since each individual level is worth more the higher you go. 
+Upon right-clicking the block, you are presented with the following 6 options to store or retrieve XP. Since minecraft XP does not work in a linear fashion, with each level being worth more the higher they get, all XP values are from the _players' perspective_. That is to say, if you had 30 levels and chose to store 10 in an empty obelisk, you would be left with 20 levels, but the Obelisk GUI would read 24 levels - since each individual level is worth more the higher you go. 
 
 ![picture of obelisk main GUI](https://cdn.discordapp.com/attachments/942006560148848653/1116901820569239562/main_page.png?ex=65614de1&is=654ed8e1&hm=d2092a8666832cfaad6c074b05391fa9957b1b61662575bb9078f49a1d9b9110&)
 
-The settings page contains options to modify the radius of the XP orb vacuum functionality, as well as an option for redstone sensitivity. If redstone is set to **Enabled**, the vacuum function will only activate when the obelisk has a neighboring redstone signal. 
+The settings page contains options to modify the radius of the XP orb vacuum functionality, as well as an option for redstone sensitivity. If redstone is set to **Enabled**, the vacuum function will only activate when the Obelisk has a neighboring redstone signal. 
 
 ![picture of obelisk settings GUI](https://cdn.discordapp.com/attachments/942006560148848653/1116901820829278279/settings.png?ex=65614de1&is=654ed8e1&hm=30df737b66e0494f97b30d671e25fff655039f1d44c65143ca10eaf90bc533ad&)
 
 ## Experience Fountain
 
-The **Experience Fountain** is a device that dispenses experience orbs from its top surface. This device needs to be bound to a nearby obelisk by means of a [Staff of Attunement](https://github.com/terrarium-earth/Experience-Obelisk/wiki/3-%E2%80%90-Basic-Items#staff-of-attunement) in order to function. The fountain will deduct experience from the bound obelisk as it does so. The fountain has four modes of operation:
+The **Experience Fountain** is a device that dispenses experience orbs from its top surface. This device needs to be bound to a nearby Obelisk by means of a [Staff of Attunement](https://github.com/terrarium-earth/Experience-Obelisk/wiki/3-%E2%80%90-Basic-Items#staff-of-attunement) in order to function. The fountain will deduct experience from the bound obelisk as it does so. The Fountain has four modes of operation:
 - Slow (4 xp / second)
 - Moderate (40 xp / second)
 - Fast (400 xp / second)
@@ -33,13 +33,13 @@ These modes can by cycled by right-clicking the fountain.
 
 ![fountain picture](https://cdn.discordapp.com/attachments/942006560148848653/1174024405366607892/experience_fountain_experimental.gif?ex=6566166e&is=6553a16e&hm=e1aba2d7925312ee9e44266f782c5f0800b23cf8f5ad3a18d5fb71b3b5b0d9b3&)
 
-The fountain is activated by a neighboring redstone signal. It is also activated by a player standing on it in the absence of a redstone signal. 
+The Fountain is activated by a neighboring redstone signal. It is also activated by a player standing on it in the absence of a redstone signal. 
 
-Lastly, the fountain also provides players with an easy way to obtain Cognitium Buckets or Bottles o' Enchanting. Provided the bound obelisk has enough Cognitium, right-click a fountain with an empty bucket or an empty bottle to get a Bucket of Cognitium or a Bottle o' Enchanting. Similarly, full buckets and bottles can be emptied into the fountain to fill up its bound obelisk. This behavior works with all modded items (modded buckets, tanks with a bucket function) that extend the forge fluid capability. 
+Lastly, the Fountain also provides players with an easy way to obtain Cognitium Buckets or Bottles o' Enchanting. Provided the bound obelisk has enough Cognitium, right-click a fountain with an empty bucket or an empty bottle to get a Bucket of Cognitium or a Bottle o' Enchanting. Similarly, full buckets and bottles can be emptied into the Fountain to fill up its bound Obelisk. This behavior works with all modded items (modded buckets, tanks with a bucket function) that extend the Forge fluid capability. 
 
 ## Precision Dispeller
 
-The **precision dispeller** is a specialized piece of machinery that allows you to selectively remove enchantments you don't want from an item, and remove curses for an XP cost. It also returns slightly more XP than a vanilla grindstone. 
+The **Precision Dispeller** is a specialized piece of machinery that allows you to selectively remove enchantments you don't want from an item, and remove curses for an XP cost. It also returns slightly more XP than a vanilla grindstone. 
 
 ![](https://cdn.discordapp.com/attachments/942006560148848653/1154039892951703623/Precision_Dispeller2.gif)
 
@@ -47,5 +47,5 @@ The XP returns and XP cost are shown in points, as well as _base levels_, or the
 
 ![picture of dispeller GUI](https://cdn.discordapp.com/attachments/942006560148848653/1175032362728443944/image.png?ex=6569c12a&is=65574c2a&hm=da896d729c07577f02967cbebbffd7476f1a6e84002d841a8f3e316210847094&)
 
-In coming updates, the precision dispeller will be bindable to a nearby obelisk. Doing so will prioritize the obelisk's internal reservoir for generating and deducting XP.
+The Precision Dispeller can be bound to an Obelisk the same way as the Fountain. When bound, experience gained will be added to the Obelisk internal reservoir instead of being released as XP orbs. Likewise, the XP cost from curse removal will first be deducted from the Obelisk, and only deducted from the player if the amount of XP in the Obelisk is insufficient. 
 
