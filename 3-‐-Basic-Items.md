@@ -8,11 +8,11 @@ These are crafted exactly the same way you would any other toolset.
 
 ## Staff of Attunement
 
-The **Staff of Attunement** is a handheld device used for binding XP-consuming blocks to a nearby Experience Obelisk. As XP-consuming blocks don't have an internal fluid container of their own (i.e. you can't deliver XP to them with pipes), this is essential for their operation. Currently, this system is only used by the Experience Fountain, but more such blocks will be added in the future. 
+The **Staff of Attunement** is a handheld device used for binding XP-consuming blocks to a nearby Experience Obelisk. As XP-consuming blocks don't have an internal fluid container of their own (i.e. you can't deliver XP to them with pipes), this is essential for their operation.
 
 ![](https://cdn.discordapp.com/attachments/942006560148848653/1176566460718514248/staff_v4_large.png?ex=656f55e7&is=655ce0e7&hm=680df533e1a47b3b0c23c1bb9e63ff0aa0da4de6820c7bad23ab158bf68a981d&)
 
-Shift-right-click (SRC) an obelisk with a Staff of Attunement in order to save its location to the staff. Afterwards, any XP-consuming block that you SRC with the staff will be bound to the saved obelisk. SRC the XP-consuming block again to remove its binding. Similarly, you can also SRC the bound obelisk again to make the staff forget its location. 
+Shift-right-click (SRC) an Obelisk with a Staff of Attunement in order to save its location to the staff. Afterwards, any XP-consuming block that you SRC with the staff will be bound to the saved obelisk. SRC the XP-consuming block again to remove its binding. Similarly, you can also SRC the bound Obelisk again to make the staff forget its location. 
 
 This binding interaction has a maximum range of 32 blocks; however, long-range wireless transfer of XP is planned in the future.
 
