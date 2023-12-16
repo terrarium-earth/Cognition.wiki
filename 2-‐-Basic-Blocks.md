@@ -41,11 +41,15 @@ Lastly, the Fountain also provides players with an easy way to obtain Cognitium 
 
 The **Precision Dispeller** is a specialized piece of machinery that allows you to selectively remove enchantments you don't want from an item, and remove curses for an XP cost. It also returns slightly more XP than a vanilla grindstone. 
 
+The Precision Dispeller does not require binding to an Obelisk. When unbound, it will dispense any XP gained as XP orbs the same way as a vanilla grindstone, and draw XP from the player when removing curses. 
+
+However, should you want to, the Precision Dispeller can be bound to an Obelisk the same way as the Fountain. When bound, experience gained will be added to the Obelisk internal reservoir instead of being released as XP orbs. Likewise, the XP cost from curse removal will first be deducted from the Obelisk, and only deducted from the player if the amount of XP in the Obelisk is insufficient. 
+
 ![](https://cdn.discordapp.com/attachments/942006560148848653/1154039892951703623/Precision_Dispeller2.gif)
 
 The XP returns and XP cost are shown in points, as well as _base levels_, or the number of levels you would have if you started at 0 levels and gained that amount of points. Base levels are absolute and _do not scale_ with however much XP is on your person. So if you were to have 50 levels on your person, and remove a curse with a base level cost of 30, you would be left with around 44 levels. This is intentional and not a bug. 
 
 ![picture of dispeller GUI](https://cdn.discordapp.com/attachments/942006560148848653/1175032362728443944/image.png?ex=6569c12a&is=65574c2a&hm=da896d729c07577f02967cbebbffd7476f1a6e84002d841a8f3e316210847094&)
 
-The Precision Dispeller can be bound to an Obelisk the same way as the Fountain. When bound, experience gained will be added to the Obelisk internal reservoir instead of being released as XP orbs. Likewise, the XP cost from curse removal will first be deducted from the Obelisk, and only deducted from the player if the amount of XP in the Obelisk is insufficient. 
+
 
