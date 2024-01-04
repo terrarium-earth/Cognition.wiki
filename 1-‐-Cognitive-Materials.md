@@ -28,6 +28,8 @@ Cognitive amalgam can be further combined with iron to derive a strong and rigid
 
 Cognitive Alloy and Cognitive Crystal can be crafted into blocks for more compact storage. Aside from that, these blocks are also blast resistant, and can be used as beacon bases. 
 
+![](https://cdn.discordapp.com/attachments/942006560148848653/1192414270399467540/2024-01-04_18.28.21.png?ex=65a8fd54&is=65968854&hm=83d88709947e140f4c1b5c68d2303a0a6eb5cc501901e1de23829027834646b3&)
+
 ## Assemblies
 
 Assemblies act like circuit boards except they run on Cognitium instead of electricity. They are essential in creating complex devices. As of now only the Astute Assembly has been added, which is used in crafting the obelisk, fountain and dispeller.
