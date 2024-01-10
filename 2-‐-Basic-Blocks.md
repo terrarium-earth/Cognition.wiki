@@ -3,19 +3,27 @@
 
 The **Experience Obelisk** is a device that lets you easily store and retrieve large amounts of XP. Every point of experience is converted into 20mB of Cognitium, which is then stored as a fluid in the Obelisk's internal reservoir. This fluid can be transferred to external tanks or elsewhere using fluid pipes from most mods.
 
-Fluids from other mods tagged "forge:experience" that are added to the whitelist in the config file can also be piped into the Obelisk, upon which they will automatically be converted into Cognitium. Do note that this is **irreversible** as the mod does not provide a way to directly convert Cognitium back to other modded fluids. 
-
-That said, you could use the Experience Fountain to convert Cognitium into experience orbs, then use a modded block with an XP-absorbing function to return you the desired fluid.
-
 ![](https://cdn.discordapp.com/attachments/942006560148848653/1154039886001733767/Experience_Obelisk2.gif)
 
-By default, each Obelisk can store 10^8 mB of Cognitium — which translates to just over 1072 levels. The storage space of the Obelisk can be adjusted in the config file.
+Fluids from other mods tagged "forge:experience" that are whitelisted can also be piped into the Obelisk, upon which they will automatically be converted into Cognitium. 
+1. Do note that this is **irreversible** as the mod does not provide a way to directly convert Cognitium back to other modded fluids. 
+2. That said, you could use the Experience Fountain to convert Cognitium back into experience orbs, then use a modded block with an XP-absorbing function to return you the desired fluid.
+
+The following fluids are supported by default:
+- Fluid XP (Mob Grinding Utils)
+- Experience (CoFH Core / Thermal)
+- Essence (Industrial Foregoing)
+- Experience (Sophisticated Backpacks)
+- XP Juice (EnderIO) 
+You can modify this list in the config file. 
+
+Each Obelisk can store 100,000,000 mB of Cognitium — which translates to just over 1072 XP levels. The storage space of the Obelisk can be adjusted in the config file.
 
 The Obelisk also has a passive XP-vacuum function which is active by default. The Obelisk will vacuum up all experience orbs in a set radius, adding them to its internal storage. This behavior can be adjusted in the settings page.
 
-Upon right-clicking the block, you are presented with the following 6 options to store or retrieve XP. Since minecraft XP does not work in a linear fashion, with each level being worth more the higher they get, all XP values are from the _players' perspective_. That is to say, if you had 30 levels and chose to store 10 in an empty obelisk, you would be left with 20 levels, but the Obelisk GUI would read 24 levels - since each individual level is worth more the higher you go. 
-
 ![picture of obelisk main GUI](https://cdn.discordapp.com/attachments/942006560148848653/1116901820569239562/main_page.png?ex=65614de1&is=654ed8e1&hm=d2092a8666832cfaad6c074b05391fa9957b1b61662575bb9078f49a1d9b9110&)
+
+Upon right-clicking the block, you are presented with the following 6 options to store or retrieve XP. Since minecraft XP does not work in a linear fashion, with each level being worth more the higher they get, all XP values are from the _players' perspective_. That is to say, if you had 30 levels and chose to store 10 in an empty obelisk, you would be left with 20 levels, but the Obelisk GUI would read 24 levels - since each individual level is worth more the higher you go. 
 
 The settings page contains options to modify the radius of the XP orb vacuum functionality, as well as an option for redstone sensitivity. If redstone is set to **Enabled**, the vacuum function will only activate when the Obelisk has a neighboring redstone signal. 
 
