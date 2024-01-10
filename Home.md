@@ -12,4 +12,6 @@ Mod Pages:
 - [Curseforge](https://legacy.curseforge.com/minecraft/mc-mods/experience-obelisk)
 - [Modrinth](https://modrinth.com/mod/experience-obelisk)
 
+For updates on the progress of the mod, or if you just wanna hang out and chat, join the official [Terrarium discord](http://discord.terrarium.earth/)! 
+
 ![speen](https://cdn.discordapp.com/attachments/942006560148848653/1147770439549059153/Experience_Obelisk.gif)
