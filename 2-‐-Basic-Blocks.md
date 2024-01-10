@@ -1,7 +1,7 @@
 
 ## Experience Obelisk
 
-The **Experience Obelisk** is a device that lets you easily store and retrieve large amounts of XP. Every point of experience is converted into 20mB of Cognitium, which is then stored as a fluid in the Obelisk's internal reservoir. This fluid can be transferred to external tanks or elsewhere using fluid pipes from most mods.
+The **Experience Obelisk** is a device that lets you easily store and retrieve large amounts of XP. Every point of experience is converted into 20mB of Cognitium, which is then stored in the Obelisk's internal reservoir. This fluid can be transferred to external tanks or elsewhere using fluid pipes from most mods. Each Obelisk can store 100,000,000 mB of Cognitium — which translates to just over 1072 XP levels. The storage space of the Obelisk can be adjusted in the config file.
 
 ![](https://cdn.discordapp.com/attachments/942006560148848653/1154039886001733767/Experience_Obelisk2.gif)
 
@@ -15,11 +15,12 @@ The following fluids are supported by default:
 - Essence (Industrial Foregoing)
 - Experience (Sophisticated Backpacks)
 - XP Juice (EnderIO) 
-\You can modify this list in the config file. 
 
-Each Obelisk can store 100,000,000 mB of Cognitium — which translates to just over 1072 XP levels. The storage space of the Obelisk can be adjusted in the config file.
+You can modify this list in the config file. 
 
 The Obelisk also has a passive XP-vacuum function which is active by default. The Obelisk will vacuum up all experience orbs in a set radius, adding them to its internal storage. This behavior can be adjusted in the settings page.
+
+### GUI
 
 ![picture of obelisk main GUI](https://cdn.discordapp.com/attachments/942006560148848653/1116901820569239562/main_page.png?ex=65614de1&is=654ed8e1&hm=d2092a8666832cfaad6c074b05391fa9957b1b61662575bb9078f49a1d9b9110&)
 
