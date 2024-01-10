@@ -6,7 +6,7 @@ The **Experience Obelisk** is a device that lets you easily store and retrieve l
 ![](https://cdn.discordapp.com/attachments/942006560148848653/1154039886001733767/Experience_Obelisk2.gif)
 
 Fluids from other mods tagged "forge:experience" that are whitelisted can also be piped into the Obelisk, upon which they will automatically be converted into Cognitium. 
-1. Do note that this is **irreversible** as the mod does not provide a way to directly convert Cognitium back to other modded fluids. 
+1. Do note that this is **irreversible** as the mod does not provide a way to directly convert Cognitium back to other fluids. 
 2. That said, you could use the Experience Fountain to convert Cognitium back into experience orbs, then use a modded block with an XP-absorbing function to return you the desired fluid.
 
 The following fluids are supported by default:
