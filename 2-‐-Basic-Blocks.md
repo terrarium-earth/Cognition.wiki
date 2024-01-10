@@ -15,7 +15,7 @@ The following fluids are supported by default:
 - Essence (Industrial Foregoing)
 - Experience (Sophisticated Backpacks)
 - XP Juice (EnderIO) 
-You can modify this list in the config file. 
+\You can modify this list in the config file. 
 
 Each Obelisk can store 100,000,000 mB of Cognitium — which translates to just over 1072 XP levels. The storage space of the Obelisk can be adjusted in the config file.
 
