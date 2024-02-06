@@ -1,6 +1,6 @@
 # Welcome to the Cognition wiki!
 
-**Cognition** is a magic / tech mod available for Minecraft 1.18.2, 1.19.2 and 1.20.1. Prior to release v2.0.0, this mod used to be known as "Experience Obelisk", and added a single block of the same name to the game. This mod has since been reworked to add more blocks and items apart from the Obelisk, and the end goal is a full-fledged mod focusing on the storage, transport, and manipulation of player XP for all sorts of exciting stuff. The mod and wiki are still a work in progress; more is to come soon!
+**Cognition** is a magic / tech mod available for Minecraft 1.18.2, 1.19.2 and 1.20.1. Prior to release v2.0.0, this mod used to be known as "Experience Obelisk", and added a single block of the same name to the game. This mod has since been reworked to add more blocks and items apart from the Obelisk, and the end goal is a full-fledged mod focusing on the storage, transport, and manipulation of player XP for all sorts of exciting stuff. 
 
 Cognition requires [geckolib 3](https://modrinth.com/mod/geckolib) for 1.18.2 and 1.19.2 versions, and [geckolib 4](https://modrinth.com/mod/geckolib/version/4.2.1) for 1.20.1. You may also want to install [Curios API](https://modrinth.com/mod/curios); this is an optional dependency that allows you to wear items from this mod in Curios slots. 
 
@@ -12,6 +12,6 @@ Mod Pages:
 - [Curseforge](https://legacy.curseforge.com/minecraft/mc-mods/experience-obelisk)
 - [Modrinth](https://modrinth.com/mod/experience-obelisk)
 
-For updates on the progress of the mod, or if you just wanna hang out and chat, join the official [Terrarium discord](http://discord.terrarium.earth/)! 
+The mod and wiki are still a work in progress; more is to come soon! For updates on the progress of the mod, or if you just wanna hang out and chat, join the official [Terrarium discord](http://discord.terrarium.earth/)! 
 
 ![speen](https://cdn.discordapp.com/attachments/942006560148848653/1147770439549059153/Experience_Obelisk.gif)
