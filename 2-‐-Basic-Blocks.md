@@ -60,7 +60,7 @@ However, should you want to, the Precision Dispeller can be bound to an Obelisk 
 
 The XP returns and XP cost are shown in points, as well as _base levels_, or the number of levels you would have if you started at 0 levels and gained that amount of points. Base levels are absolute and _do not scale_ with however much XP is on your person. So if you were to have 50 levels on your person, and remove a curse with a base level cost of 30, you would be left with around 44 levels. This is intentional and not a bug. 
 
-![picture of dispeller GUI](https://cdn.discordapp.com/attachments/942006560148848653/1175032362728443944/image.png?ex=6569c12a&is=65574c2a&hm=da896d729c07577f02967cbebbffd7476f1a6e84002d841a8f3e316210847094&)
+![picture of dispeller GUI](https://cdn.discordapp.com/attachments/942006560148848653/1175032362728443944/image.png?ex=65eaf42a&is=65d87f2a&hm=f21d7a8085c5d9304fa9087ee7adcb64d47b098f5658387e726cc537a719b884&)
 
 
 
