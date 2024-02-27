@@ -50,7 +50,7 @@ Lastly, the Fountain also provides players with an easy way to obtain Cognitium 
 
 ## Precision Dispeller
 
-The **Precision Dispeller** is a specialized piece of machinery that allows you to selectively remove enchantments you don't want from an item, and remove curses for an XP cost. It also returns slightly more XP than a vanilla grindstone. 
+The **Precision Dispeller** is a specialized piece of machinery that allows you to selectively remove enchantments you don't want from an item, and remove curses for an XP cost of 30 base levels. It also returns slightly more XP than a vanilla grindstone. 
 
 The Precision Dispeller does not require binding to an Obelisk. When unbound, it will dispense any XP gained as XP orbs the same way as a vanilla grindstone, and draw XP from the player when removing curses. 
 
