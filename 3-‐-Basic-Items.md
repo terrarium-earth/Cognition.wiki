@@ -1,6 +1,6 @@
 ## Cognitive Toolset
 
-On top of being more durable than iron, you find that tools made of Cognitive Alloy are more comfortable to wield - affording you an extra block of reach distance and a slightly faster mining speed.
+Cognitive Alloy tools afford you an extra block of reach distance and a slightly faster mining speed.
 
 These are crafted exactly the same way you would any other toolset.
 
@@ -18,7 +18,7 @@ This binding interaction has a maximum range of 32 blocks; however, long-range w
 
 ## Enlightened Amulet
 
-The **Enlightened Amulet** is an item that, when active, vacuums up all XP orbs in a 6 block radius and combines them into single orb at the player's position. The amulet is active anywhere in your inventory. It can be activated and inactivated by shift-right-clicking while it is in your hand. The range of the amulet can be edited in the config file. 
+The **Enlightened Amulet** is an item that, when active, vacuums up all XP orbs in a 6 block radius and combines them into a single orb at the player's position. The amulet is active anywhere in your inventory. It can be activated and inactivated by shift-right-clicking while it is in your hand. The range of the amulet can be edited in the config file. 
 
 ![enlightened amulet](https://files.catbox.moe/3lveu5.png)
 
