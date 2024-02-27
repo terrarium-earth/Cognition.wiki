@@ -5,7 +5,7 @@ The **Experience Obelisk** is a device that lets you easily store and retrieve l
 
 The Obelisk also has a passive XP-vacuum function which is active by default. The Obelisk will vacuum up all experience orbs in a set radius, adding them to its internal storage. This behavior can be adjusted in the settings page.
 
-![](https://cdn.discordapp.com/attachments/942006560148848653/1154039886001733767/Experience_Obelisk2.gif)
+![picture of obelisk](https://files.catbox.moe/4wj4ja.gif)
 
 ### Modded Compatibility
 
@@ -24,13 +24,13 @@ You can modify this list in the config file.
 
 ### GUI
 
-![picture of obelisk main GUI](https://cdn.discordapp.com/attachments/942006560148848653/1116901820569239562/main_page.png?ex=65614de1&is=654ed8e1&hm=d2092a8666832cfaad6c074b05391fa9957b1b61662575bb9078f49a1d9b9110&)
+![picture of obelisk main GUI](https://files.catbox.moe/em47uc.png)
 
 Upon right-clicking the block, you are presented with the following 6 options to store or retrieve XP. Since minecraft XP does not work in a linear fashion, with each level being worth more the higher they get, all XP values are from the _players' perspective_. That is to say, if you had 30 levels and chose to store 10 in an empty obelisk, you would be left with 20 levels, but the Obelisk GUI would read 24 levels - since each individual level is worth more the higher you go. 
 
 The settings page contains options to modify the radius of the XP orb vacuum functionality, as well as an option for redstone sensitivity. If redstone is set to **Enabled**, the vacuum function will only activate when the Obelisk has a neighboring redstone signal. When set to **Ignored**, the vacuum function will be active all the time. 
 
-![picture of obelisk settings GUI](https://cdn.discordapp.com/attachments/942006560148848653/1116901820829278279/settings.png?ex=65614de1&is=654ed8e1&hm=30df737b66e0494f97b30d671e25fff655039f1d44c65143ca10eaf90bc533ad&)
+![picture of obelisk settings GUI](https://files.catbox.moe/v2xi86.png)
 
 ## Experience Fountain
 
@@ -42,7 +42,7 @@ The **Experience Fountain** is a device that dispenses experience orbs from its 
 
 These modes can by cycled by right-clicking the fountain.
 
-![fountain picture](https://cdn.discordapp.com/attachments/942006560148848653/1174024405366607892/experience_fountain_experimental.gif?ex=6566166e&is=6553a16e&hm=e1aba2d7925312ee9e44266f782c5f0800b23cf8f5ad3a18d5fb71b3b5b0d9b3&)
+![fountain picture](https://files.catbox.moe/w4xuhq.gif)
 
 The Fountain is activated by a neighboring redstone signal. It is also activated by a player standing on it in the absence of a redstone signal. 
 
@@ -56,11 +56,11 @@ The Precision Dispeller does not require binding to an Obelisk. When unbound, it
 
 However, should you want to, the Precision Dispeller can be bound to an Obelisk the same way as the Fountain. When bound, experience gained will be added to the Obelisk internal reservoir instead of being released as XP orbs. Likewise, the XP cost from curse removal will first be deducted from the Obelisk, and only deducted from the player if the amount of XP in the Obelisk is insufficient. 
 
-![](https://cdn.discordapp.com/attachments/942006560148848653/1154039892951703623/Precision_Dispeller2.gif)
+![picture of dispeller](https://files.catbox.moe/njgj32.gif)
 
 The XP returns and XP cost are shown in points, as well as _base levels_, or the number of levels you would have if you started at 0 levels and gained that amount of points. Base levels are absolute and _do not scale_ with however much XP is on your person. So if you were to have 50 levels on your person, and remove a curse with a base level cost of 30, you would be left with around 44 levels. This is intentional and not a bug. 
 
-![picture of dispeller GUI](https://cdn.discordapp.com/attachments/942006560148848653/1175032362728443944/image.png?ex=65eaf42a&is=65d87f2a&hm=f21d7a8085c5d9304fa9087ee7adcb64d47b098f5658387e726cc537a719b884&)
+![picture of dispeller GUI](https://files.catbox.moe/9lc0jt.png)
 
 
 
