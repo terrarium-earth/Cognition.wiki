@@ -14,4 +14,4 @@ Mod Pages:
 
 The mod and wiki are still a work in progress; more is to come soon! For updates on the progress of the mod, or if you just wanna hang out and chat, join the official [Terrarium discord](http://discord.terrarium.earth/)! 
 
-![speen](https://cdn.discordapp.com/attachments/942006560148848653/1154037208324513802/Experience_Obelisk.gif?ex=65e866e7&is=65d5f1e7&hm=9600c634465d4511a88441cf8a5a849e152986a969dc94794556a0677547f428&)
+![speen](https://files.catbox.moe/v3vmy5.gif)
