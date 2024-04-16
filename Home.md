@@ -10,6 +10,16 @@ For backward compatibility, the **mod id remains "experienceobelisk"**, which is
 
 Please note that this wiki assumes you have JEI or some other recipe viewer installed. Crafting recipes will not be provided for every block or item added by the mod. 
 
+##FAQ
+
+**Q:** Any plans for a fabric port?
+
+**A:** I would like to support fabric, but the current priority for me now is adding content to the mod. If a fabric port were to come, it would not be in the near future.
+
+**Q:** When will the mod be released for version 1.x.x?
+
+**A:** I aim to offer support for at least one version from each of the three latest major Minecraft updates. This is currently 1.20.1, 1.19.2, and 1.18.2. If a version has not been supported yet it is either because I haven't had time to work on it, or because the player base for that particular version just isn't there. I will not backport or maintain older versions.
+
 ## Mod Pages
 - [Curseforge](https://legacy.curseforge.com/minecraft/mc-mods/experience-obelisk)
 - [Modrinth](https://modrinth.com/mod/experience-obelisk)
