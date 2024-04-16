@@ -18,9 +18,9 @@ Cognitive flux, by itself, is a loose and crumbly substance, and not much use fo
 
 ## Cognitive Alloy and Cognitive Crystal 
 
-Cognitive amalgam can be further combined with iron to derive a strong and rigid alloy well-suited for manufacturing machines, or with emerald, to produce crystals remarkably suited for transmitting and receiving cognitium without the need of wires or pipes.
+Cognitive amalgam can be further combined with copper to derive a strong and rigid alloy well-suited for manufacturing machines, or with emerald, to produce crystals remarkably suited for transmitting and receiving cognitium without the need of wires or pipes.
 
-![](https://files.catbox.moe/9tiyan.png)
+![](--remove--https://files.catbox.moe/9tiyan.png)
 
 ![](https://files.catbox.moe/f5ikd8.png)
 
