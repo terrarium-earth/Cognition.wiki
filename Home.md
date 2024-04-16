@@ -10,7 +10,7 @@ For backward compatibility, the **mod id remains "experienceobelisk"**, which is
 
 Please note that this wiki assumes you have JEI or some other recipe viewer installed. Crafting recipes will not be provided for every block or item added by the mod. 
 
-##FAQ
+## FAQ
 
 **Q:** Any plans for a fabric port?
 
