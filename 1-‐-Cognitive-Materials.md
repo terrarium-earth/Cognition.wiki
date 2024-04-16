@@ -12,13 +12,13 @@ This recipe is shapeless, which is to say, you can put each of the ingredients a
 
 ## Cognitive Amalgam
 
-Cognitive flux, by itself, is a loose and crumbly substance, and not much use for anything. However, it may be fired in a furnace or blast furnace to produce **cognitive amalgam**, a much more durable and useful material. 
+Cognitive Flux, by itself, is a loose and crumbly substance, and not much use for anything. However, it may be fired in a furnace or blast furnace to produce **cognitive amalgam**, a much more durable and useful material. 
 
 ![](https://files.catbox.moe/vvslte.png)
 
 ## Cognitive Alloy and Cognitive Crystal 
 
-Cognitive amalgam can be further combined with copper to derive a strong and rigid alloy well-suited for manufacturing machines, or with emerald, to produce crystals remarkably suited for transmitting and receiving cognitium without the need of wires or pipes.
+Cognitive Amalgam can be further combined with copper to derive a strong and rigid alloy well-suited for manufacturing machines, or with emerald, to produce crystals remarkably suited for transmitting and receiving Cognitium without the need of wires or pipes.
 
 ![](--remove--https://files.catbox.moe/9tiyan.png)
 
