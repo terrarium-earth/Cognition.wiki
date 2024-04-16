@@ -1,6 +1,6 @@
 ## Cognitive Toolset
 
-Cognitive tools give you +1 extra entity and block reach. They also have the same attack damage and mining speed as diamond tools. However, they have the same mining level as iron tools (meaning you can't collect obsidian with them), and they have a lower durability.
+Cognitive tools give you +1 extra entity and block reach. They also have the same attack damage and mining speed as diamond tools. However, they have the same mining level as iron tools (meaning you can't collect obsidian with them), and a lower durability than diamond tools.
 
 These are crafted by smithing iron tools with Cognitive Alloy with an Astute Assembly as a template.
 
