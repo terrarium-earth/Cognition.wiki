@@ -50,7 +50,9 @@ These modes can by cycled by right-clicking the fountain.
 
 The Fountain is activated by a neighboring redstone signal. It is also activated by a player standing on it in the absence of a redstone signal. 
 
-Lastly, the Fountain also provides players with an easy way to obtain Cognitium Buckets or Bottles o' Enchanting. Provided the bound obelisk has enough Cognitium, right-click a fountain with an empty bucket or an empty bottle to get a Bucket of Cognitium or a Bottle o' Enchanting. Similarly, full buckets and bottles can be emptied into the Fountain to fill up its bound Obelisk. This behavior works with all modded items (modded buckets, tanks with a bucket function) that extend the Forge fluid capability. 
+### Filling Experience Items
+
+The Fountain has the additional function of filling container items with XP. Provided the bound obelisk has enough Cognitium, right-clicking the fountain with an empty bottle will give you Bottles o' Enchanting. This also works for vanilla buckets, and any modded item with a fluid-container function such as tanks.
 
 ## Precision Dispeller
 
