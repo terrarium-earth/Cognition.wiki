@@ -32,6 +32,10 @@ The settings page contains options to modify the radius of the XP orb vacuum fun
 
 ![picture of obelisk settings GUI](https://files.catbox.moe/v2xi86.png)
 
+### Known Issues
+
+When transferring large amounts of XP in and out (more than the default capacity of 1072 levels) you may encounter a bug where a small amount of XP is lost or duplicated. This is a consequence of [MC-271084](https://bugs.mojang.com/browse/MC-271084). I'm currently trying to find a workaround!
+
 ## Experience Fountain
 
 The **Experience Fountain** is a device that dispenses experience orbs from its top surface. This device needs to be bound to a nearby Obelisk by means of a [Staff of Attunement](https://github.com/terrarium-earth/Experience-Obelisk/wiki/3-%E2%80%90-Basic-Items#staff-of-attunement) in order to function. The fountain will deduct experience from the bound obelisk as it does so. The Fountain has four modes of operation:
