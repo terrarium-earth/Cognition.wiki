@@ -4,7 +4,7 @@ Cognitive materials are the backbone of all things experience manipulation, and 
 
 ## Cognitive Flux
 
-Long ago, it was discovered that a strange mixture of soul sand, nether quartz, and lapis lazuli had peculiar properties conducive to harnessing experience in its raw form. To make this so called '**cognitive flux**', simply craft the ingredients together as follows:
+Long ago, it was discovered that a strange mixture of soul sand, nether quartz, and lapis lazuli had peculiar properties conducive to experience manipulation. To make this so called '**cognitive flux**', simply craft the ingredients together as follows:
 
 ![](https://files.catbox.moe/9il3zk.png)
 
