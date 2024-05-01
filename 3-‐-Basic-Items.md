@@ -8,7 +8,7 @@ These are crafted by smithing iron tools with Cognitive Alloy with an Astute Ass
 
 ## Staff of Attunement
 
-The **Staff of Attunement** is a handheld device used for binding XP-consuming blocks to a nearby Experience Obelisk. As XP-consuming blocks don't have an internal fluid container of their own (i.e. you can't deliver XP to them with pipes), this is essential for their operation.
+The **Staff of Attunement** is a handheld device used for binding XP-consuming blocks to a nearby Experience Obelisk. As XP-consuming blocks don't have an internal fluid container of their own, i.e. you can't deliver XP to them with pipes, this is required for their operation.
 
 ![staff of attunement](https://files.catbox.moe/o83smy.png)
 
