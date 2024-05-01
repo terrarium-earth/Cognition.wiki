@@ -1,4 +1,4 @@
-Cognitive materials are the backbone of all things experience manipulation, and making some basic ones are your first step in your quest to harness **Cognitium** - a vibrant green fluid best described as knowledge itself given corporeal form. Cognitium is derived from XP and serves as the main source of energy for blocks and items in this mod.
+Cognitive materials are the backbone of all things experience manipulation, and making some basic ones are your first step in your quest to harness **Cognitium**. Cognitium is derived from XP and serves as the main source of energy for blocks and items in this mod.
 
 ***
 
