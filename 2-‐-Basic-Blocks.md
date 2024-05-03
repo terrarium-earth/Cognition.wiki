@@ -34,7 +34,7 @@ The settings page contains options to modify the radius of the XP orb vacuum fun
 
 ### Known Issues
 
-When transferring large amounts of XP in and out (more than the default capacity of 1072 levels) you may encounter a bug where a small amount of XP is lost or duplicated. This is a consequence of [MC-271084](https://bugs.mojang.com/browse/MC-271084), and only applies to using the GUI (piping it around is fine). I'm currently trying to find a workaround!
+When the obelisk capacity is set above the default, you may encounter a bug where a small amount of XP is lost or duplicated when transferring large volumes of XP in or out. This is a consequence of [MC-271084](https://bugs.mojang.com/browse/MC-271084), and only applies to using the GUI (piping it around is fine). I'm currently trying to find a workaround!
 
 ## Experience Fountain
 
