@@ -66,13 +66,16 @@ However, should you want to, the Precision Dispeller can be bound to an Obelisk 
 
 ![picture of dispeller GUI](https://files.catbox.moe/9lc0jt.png)
 
-### A Word on XP Costs in this Mod
+## Cognitive Material Blocks
+
+Cognitive Alloy and Cognitive Crystal can be crafted into blocks for more compact storage. Aside from that, these blocks are also blast resistant, and can be used as beacon bases. 
+
+![](https://files.catbox.moe/q1kb5a.png)
+
+## A Word on XP Costs in this Mod
 
 As you know, the minecraft experience system is non-linear, and levels take more and more XP to fill up the higher you go. As such, to make things simple, the dispeller and all upcoming XP-consuming blocks will have costs measured in points (unless otherwise mentioned). 
 
 To make things more intuitive for the player, the _base level_ cost is also shown. This is the amount of levels you would have if you started at 0 experience levels, and gained that prescribed amount of points. For instance, 1395 XP would be equivalent to 30 base levels. Unlike regular costs in vanilla minecraft like in the enchanting table or anvil, base level costs are absolute and _do not scale_ with however much XP is on your person. Something with a 30 base level cost would cost you 1395 XP regardless of whether you have 50 levels or a 100 levels in your XP bar. 
-
-
-
 
 
