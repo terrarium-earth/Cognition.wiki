@@ -7,7 +7,7 @@ The Obelisk also has a passive XP-vacuum function which is active by default. Th
 
 ![picture of obelisk](https://files.catbox.moe/4wj4ja.gif)
 
-### - Modded Compatibility
+### Modded Compatibility
 
 Fluids from other mods tagged "forge:experience" that are whitelisted can also be piped into the Obelisk, upon which they will automatically be converted into Cognitium. 
 - Do note that this is **irreversible** as the mod does not provide a way to directly convert Cognitium back to other fluids. 
@@ -71,6 +71,16 @@ However, should you want to, the Precision Dispeller can be bound to an Obelisk 
 Cognitive Alloy and Cognitive Crystal can be crafted into blocks for more compact storage. Aside from that, these blocks are also blast resistant, and can be used as beacon bases. 
 
 ![](https://files.catbox.moe/q1kb5a.png)
+
+## Accelerator Blocks
+
+The Accelerator launches all entities in the 1x1x1 space directly in front of it in the direction it is facing. It can be rotated by right-clicking with a Staff of Attunement. The redstone sensitivity can also be toggled on and off by shift-right-clicking with a Staff of Attunement.
+
+The Linear Accelerator is very similar, and launches all entities in the 1x1x1 space above it in the direction it is pointing. It can be likewise rotated and have its redstone sensitivity toggled by using the Staff of Attunement. Unlike the Accelerator however, it can only be rotated within the horizontal plane. 
+
+## Whisperglass
+
+Whisperglass is an incredibly slippery block, similar to blue ice. It may be used in conjunction with the Accelerator blocks to transport experience orbs, items or even mobs long distances. 
 
 ## A Word on XP Costs in this Mod
 
