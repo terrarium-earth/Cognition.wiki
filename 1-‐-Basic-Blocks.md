@@ -78,9 +78,15 @@ The Accelerator launches all entities in the 1x1x1 space directly in front of it
 
 The Linear Accelerator is very similar, and launches all entities in the 1x1x1 space above it in the direction it is pointing. It can be likewise rotated and have its redstone sensitivity toggled by using the Staff of Attunement. Unlike the Accelerator however, it can only be rotated within the horizontal plane. 
 
+When redstone sensitivity is set to "Enabled", the block will only activate when a redstone signal is applied; otherwise, it will remain inactive (blocks on the right of the image)
+
+![](https://files.catbox.moe/vbq4mu.png)
+
 ## Whisperglass
 
 Whisperglass is an incredibly slippery block, similar to blue ice. It may be used in conjunction with the Accelerator blocks to transport experience orbs, items or even mobs long distances. 
+
+![](https://files.catbox.moe/8xzjro.png)
 
 ## A Word on XP Costs in this Mod
 
