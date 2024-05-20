@@ -7,7 +7,7 @@ The Obelisk also has a passive XP-vacuum function which is active by default. Th
 
 ![picture of obelisk](https://files.catbox.moe/4wj4ja.gif)
 
-*Modded Compatibility*
+**__Modded Compatibility__**
 
 Fluids from other mods tagged "forge:experience" that are whitelisted can also be piped into the Obelisk, upon which they will automatically be converted into Cognitium. 
 - Do note that this is **irreversible** as the mod does not provide a way to directly convert Cognitium back to other fluids. 
