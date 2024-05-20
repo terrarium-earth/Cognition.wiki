@@ -20,7 +20,7 @@ The conversion between dye color and text color is as follows:
 - brown dye -> dark gray text
 - green dye -> dark green text
 - red dye -> dark red text
-- black -> black text
+- black dye -> black text
 
 You can also change the name formatting of an item by combining it with some special items:
 - end crystal -> obfuscated
