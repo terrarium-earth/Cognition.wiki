@@ -18,7 +18,9 @@ The maximum binding range is 48 blocks. However, long-range wireless transfer of
 
 ## Enlightened Amulet
 
-The **Enlightened Amulet** is an item that, when active, vacuums up all XP orbs in a 6 block radius and combines them into a single orb at the player's position. The amulet is active anywhere in your inventory. It can be activated and inactivated by shift-right-clicking while it is in your hand. The range of the amulet can be edited in the config file. 
+The **Enlightened Amulet** is an item that, when active, vacuums up all XP orbs in a set radius and combines them into a single orb at the player's position. This makes collecting large amounts of orbs far faster, and allows you to collect orbs through solid blocks.
+
+The amulet is active anywhere in your inventory and can be activated and inactivated by shift-right-clicking while it is in your hand. The default range of the amulet is 8 blocks but this can be edited in the config file.
 
 ![enlightened amulet](https://files.catbox.moe/3lveu5.png)
 
