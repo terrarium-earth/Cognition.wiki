@@ -78,7 +78,7 @@ Cognitive Alloy and Cognitive Crystal can be crafted into blocks for more compac
 
 ![](https://files.catbox.moe/q1kb5a.png)
 
-## Accelerator Blocks
+## Accelerators
 
 The Accelerator launches all entities in the 1x1x1 space directly in front of it in the direction it is facing. It can be rotated by right-clicking with a Staff of Attunement. The redstone sensitivity can also be toggled on and off by shift-right-clicking with a Staff of Attunement.
 
