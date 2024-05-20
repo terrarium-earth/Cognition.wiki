@@ -10,7 +10,7 @@ For backward compatibility, the **mod id remains "experienceobelisk"**, which is
 
 The **config file** is named "experienceobelisk-common.toml" and can be found in the config folder of your modpack.
 
-Please note that this wiki assumes you have JEI or some other recipe viewer installed. Crafting recipes will not be provided for every block or item added by the mod. 
+Please note that this wiki assumes you have JEI or some other recipe viewer installed. Crafting recipes will not be provided for blocks or items added by the mod. 
 
 ## FAQ
 
