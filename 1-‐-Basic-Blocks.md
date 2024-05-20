@@ -7,7 +7,7 @@ The Obelisk also has a passive XP-vacuum function which is active by default. Th
 
 ![picture of obelisk](https://files.catbox.moe/4wj4ja.gif)
 
-**__Modded Compatibility__**
+**Modded Compatibility**
 
 Fluids from other mods tagged "forge:experience" that are whitelisted can also be piped into the Obelisk, upon which they will automatically be converted into Cognitium. 
 - Do note that this is **irreversible** as the mod does not provide a way to directly convert Cognitium back to other fluids. 
@@ -22,7 +22,7 @@ The following fluids are supported by default:
 
 You can modify this list in the config file. 
 
-GUI
+**GUI**
 
 ![picture of obelisk main GUI](https://files.catbox.moe/em47uc.png)
 
@@ -32,7 +32,7 @@ The settings page contains options to modify the radius of the XP orb vacuum fun
 
 ![picture of obelisk settings GUI](https://files.catbox.moe/v2xi86.png)
 
-Known Issues
+**Known Issues**
 
 When the obelisk capacity is set above the default, you may encounter a bug where a small amount of XP is lost or duplicated when transferring large volumes of XP in or out. This is a consequence of [MC-271084](https://bugs.mojang.com/browse/MC-271084), and only applies to using the GUI (piping it around is fine). I'm currently trying to find a workaround!
 
@@ -50,7 +50,7 @@ These modes can by cycled by right-clicking the fountain.
 
 The Fountain is activated by a neighboring redstone signal. It is also activated by a player standing on it in the absence of a redstone signal. 
 
-Filling Experience Items
+**Filling Experience Items**
 
 The Fountain has the additional function of filling container items with XP. Provided the bound obelisk has enough Cognitium, right-clicking the fountain with an empty bottle will give you Bottles o' Enchanting. This also works for vanilla buckets, and any modded item with a fluid-container function such as tanks.
 
@@ -65,6 +65,12 @@ However, should you want to, the Precision Dispeller can be bound to an Obelisk 
 ![picture of dispeller](https://files.catbox.moe/njgj32.gif)
 
 ![picture of dispeller GUI](https://files.catbox.moe/9lc0jt.png)
+
+**A Word on XP Costs in this Mod**
+
+As you know, the minecraft experience system is non-linear, and levels take more and more XP to fill up the higher you go. As such, to make things simple, the dispeller and all upcoming XP-consuming blocks will have costs measured in points (unless otherwise mentioned). 
+
+To make things more intuitive for the player, the _base level_ cost is also shown. This is the amount of levels you would have if you started at 0 experience levels, and gained that prescribed amount of points. For instance, 1395 XP would be equivalent to 30 base levels. Unlike regular costs in vanilla minecraft like in the enchanting table or anvil, base level costs are absolute and _do not scale_ with however much XP is on your person. Something with a 30 base level cost would cost you 1395 XP regardless of whether you have 50 levels or a 100 levels in your XP bar. 
 
 ## Cognitive Material Blocks
 
@@ -88,10 +94,6 @@ Whisperglass is an incredibly slippery block, similar to blue ice. It may be use
 
 ![](https://files.catbox.moe/8xzjro.png)
 
-## A Word on XP Costs in this Mod
 
-As you know, the minecraft experience system is non-linear, and levels take more and more XP to fill up the higher you go. As such, to make things simple, the dispeller and all upcoming XP-consuming blocks will have costs measured in points (unless otherwise mentioned). 
-
-To make things more intuitive for the player, the _base level_ cost is also shown. This is the amount of levels you would have if you started at 0 experience levels, and gained that prescribed amount of points. For instance, 1395 XP would be equivalent to 30 base levels. Unlike regular costs in vanilla minecraft like in the enchanting table or anvil, base level costs are absolute and _do not scale_ with however much XP is on your person. Something with a 30 base level cost would cost you 1395 XP regardless of whether you have 50 levels or a 100 levels in your XP bar. 
 
 
