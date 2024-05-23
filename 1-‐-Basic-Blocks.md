@@ -90,7 +90,7 @@ When redstone sensitivity is set to "Enabled", the block will only activate when
 
 ## Whisperglass
 
-Whisperglass is an incredibly slippery block, similar to blue ice. It may be used in conjunction with the Accelerator blocks to transport experience orbs, items or even mobs long distances. 
+Whisperglass is an incredibly slippery block, similar to blue ice (except even more slippery). It may be used in conjunction with the Accelerator blocks to transport experience orbs, items or even mobs long distances. 
 
 ![](https://files.catbox.moe/8xzjro.png)
 
