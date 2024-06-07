@@ -10,8 +10,7 @@ The Obelisk also has a passive XP-vacuum function which is active by default. Th
 **Modded Compatibility**
 
 Fluids from other mods tagged "forge:experience" that are whitelisted can also be piped into the Obelisk, upon which they will automatically be converted into Cognitium. 
-- Do note that this is **irreversible** as the mod does not provide a way to directly convert Cognitium back to other fluids. 
-- That said, you could use the Experience Fountain to convert Cognitium back into experience orbs, then use a modded block with an XP-absorbing function to return you the desired fluid.
+- Do note that this is likely **irreversible** as the mod does not provide a way to directly convert Cognitium back to other fluids. 
 
 The following fluids are supported by default:
 - Fluid XP (Mob Grinding Utils)
