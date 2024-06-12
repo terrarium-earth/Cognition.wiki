@@ -79,9 +79,9 @@ Cognitive Alloy and Cognitive Crystal can be crafted into blocks for more compac
 
 ## Accelerators
 
-The Accelerator launches all entities in the 1x1x1 space directly in front of it in the direction it is facing. It can be rotated by right-clicking with a Staff of Attunement. The redstone sensitivity can also be toggled on and off by shift-right-clicking with a Staff of Attunement.
+Accelerators launch all entities in the 1x1x1 space directly in front of them in the direction they are facing. Accelerators are very adept at launching experience orbs around. While they also work on other entities like items, mobs, or players, they deliver a smaller impulse. Accelerators can be rotated by right-clicking with a Staff of Attunement. The redstone sensitivity can also be toggled on and off by shift-right-clicking with a Staff of Attunement.
 
-The Linear Accelerator is very similar, and launches all entities in the 1x1x1 space above it in the direction it is pointing. It can be likewise rotated and have its redstone sensitivity toggled by using the Staff of Attunement. Unlike the Accelerator however, it can only be rotated within the horizontal plane. 
+Linear Accelerators are very similar, and launch all entities in the 1x1x1 space above them in the direction they are pointing. They can be likewise rotated and have their redstone sensitivity toggled by using the Staff of Attunement. Unlike the Accelerators however, these can only be rotated within the horizontal plane. 
 
 When redstone sensitivity is set to "Enabled", the block will only activate when a redstone signal is applied; otherwise, it will remain inactive (blocks on the right of the image)
 
@@ -89,7 +89,7 @@ When redstone sensitivity is set to "Enabled", the block will only activate when
 
 ## Whisperglass
 
-Whisperglass is an incredibly slippery block, similar to blue ice (except even more slippery). It may be used in conjunction with the Accelerator blocks to transport experience orbs, items or even mobs long distances. 
+Whisperglass is an incredibly slippery block, similar to blue ice (except even more slippery). It may be used in conjunction with the Accelerator blocks to transport experience orbs, items or mobs long distances. 
 
 ![](https://files.catbox.moe/8xzjro.png)
 
