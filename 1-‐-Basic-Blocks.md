@@ -23,9 +23,9 @@ You can modify this list in the config file.
 
 **GUI**
 
-![picture of obelisk main GUI](https://files.catbox.moe/em47uc.png)
-
 Upon right-clicking the block, you are presented with the following 6 options to store or retrieve XP. Since minecraft XP does not work in a linear fashion, with each level being worth more the higher they get, all XP values are from the _players' perspective_. That is to say, if you had 30 levels and chose to store 10 in an empty obelisk, you would be left with 20 levels, but the Obelisk GUI would read 24 levels - since each individual level is worth more the higher you go. 
+
+![picture of obelisk main GUI](https://files.catbox.moe/em47uc.png)
 
 The settings page contains options to modify the radius of the XP orb vacuum functionality, as well as an option for redstone sensitivity. If redstone is set to **Enabled**, the vacuum function will only activate when the Obelisk has a neighboring redstone signal. When set to **Ignored**, the vacuum function will be active all the time. 
 
