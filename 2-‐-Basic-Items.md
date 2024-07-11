@@ -30,7 +30,7 @@ Certain blocks, such as the accelerators, can be rotated by right-clicking them 
 
 ### Toggling Behavior
 
-Certain blocks can have their redstone sensitivity toggled on or off by shift-right-clicking them with the Staff of Attunement.
+Certain blocks can have their redstone sensitivity or activity toggled on or off by shift-right-clicking them with the Staff of Attunement.
 
 ## Enlightened Amulet
 
