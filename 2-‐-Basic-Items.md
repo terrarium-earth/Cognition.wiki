@@ -8,13 +8,29 @@ These are crafted by smithing iron tools with Cognitive Alloy with an Astute Ass
 
 ## Staff of Attunement
 
-The **Staff of Attunement** is a handheld device used for binding XP-consuming blocks to a nearby Experience Obelisk. As XP-consuming blocks don't have an internal fluid container of their own, this is required for their operation as you cannot deliver Cognitium to them with pipes.
+The **Staff of Attunement** is a handheld multitool used for manipulating blocks in this mod. 
 
 ![staff of attunement](https://files.catbox.moe/o83smy.png)
 
-Shift-right-click an Obelisk with a Staff of Attunement in order to save its location to the staff. Afterwards, any XP-consuming block that you shift-right-click with the staff will be bound to the saved obelisk. This binding can be removed by shift-right clicking the block again. The saved obelisk can be cleared from the staff by right-clicking in air.
+### Binding
+
+The Staff of Attunement is used to bind Cognitium-consuming blocks to a nearby Obelisk. As Cognitium-consuming blocks don't have an internal fluid container of their own, this is required for their operation as you cannot deliver Cognitium to them with pipes. 
+
+Shift-right-click an Obelisk with the Staff of Attunement in order to save its location to the staff. Afterwards, shift-right-click the target block to bind it to the Onelisk. This binding can be removed by shift-right clicking the block again. The saved obelisk can be cleared from the staff by right-clicking in air.
 
 The maximum binding range is 48 blocks. However, long-range wireless transfer of XP is planned in the future.
+
+### Querying
+
+Blocks can also be right-clicked with the Staff of Attunement to gain some information. Cognitium-consuming blocks will display the location of the Obelisk that they are bound to, whilst other blocks will display some useful information about their current state. 
+
+### Rotation
+
+Certain blocks, such as the accelerators, can be rotated by right-clicking them with the Staff of Attunement.
+
+### Toggling Behavior
+
+Certain blocks can have their redstone sensitivity toggled on or off by shift-right-clicking them with the Staff of Attunement.
 
 ## Enlightened Amulet
 
