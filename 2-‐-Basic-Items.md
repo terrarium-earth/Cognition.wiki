@@ -42,3 +42,10 @@ The amulet is active anywhere in your inventory and can be activated and inactiv
 
 Additionally, the amulet can be worn in the necklace slot if Curios API is installed.
 
+## Bibliophages
+
+See Experience Generation. 
+
+## Forgotten Dust
+
+Forgotten dust is a byproduct left behind after Bibliophages have finished consuming a bookshelf. As of now it has no use, except as fuel in a furnace. However, you might not want to throw all of it out just yet as there are uses planned for it in the future. 
