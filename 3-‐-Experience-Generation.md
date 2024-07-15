@@ -10,7 +10,7 @@ While infected, bookshelves undergo the following processes:
 
 2. Infection – Infected bookshelves can infect other bookshelves adjacent to (directly touching) them. Every second, a given infected bookshelf has a 2.5% chance to infect one adjacent bookshelf, if there are any present, converting it into another infected bookshelf.
 
-3. Decay – Each infected bookshelf has a set durability. Every second, infected bookshelves have a 75% chance of incrementing their decay value. When the decay value reaches the durability value, the bookshelf decays into a block of forgotten dust.
+3. Decay – Each infected bookshelf has a set durability. Every time an infected bookshelf produces an XP orb, its decay value is incremented. When its decay value becomes equal to its durability, the bookshelf decays into a block of Forgotten Dust.
 
 [pic of bookshelves, infected bookshelves & forgotten dust]
 
