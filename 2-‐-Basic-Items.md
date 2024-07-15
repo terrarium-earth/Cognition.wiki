@@ -12,7 +12,7 @@ The **Staff of Attunement** is a handheld multitool used for manipulating blocks
 
 ![staff of attunement](https://files.catbox.moe/o83smy.png)
 
-### Binding
+**Binding**
 
 The Staff of Attunement is used to bind Cognitium-consuming blocks to a nearby Obelisk. As Cognitium-consuming blocks don't have an internal fluid container of their own, this is required for their operation as you cannot deliver Cognitium to them with pipes. 
 
@@ -20,17 +20,17 @@ Shift-right-click an Obelisk with the Staff of Attunement in order to save its l
 
 The maximum binding range is 48 blocks. However, long-range wireless transfer of XP is planned in the future.
 
-### Querying
+**Querying**
 
 Blocks can also be right-clicked with the Staff of Attunement to gain some information. Cognitium-consuming blocks will display the location of the Obelisk that they are bound to, whilst other blocks will display some useful information about their current state. 
 
-### Rotation
+**Rotation**
 
 Certain blocks, such as the accelerators, can be rotated by right-clicking them with the Staff of Attunement.
 
-### Toggling Behavior
+**Toggling Behavior**
 
-Certain blocks can have their redstone sensitivity or activity toggled on or off by shift-right-clicking them with the Staff of Attunement.
+Certain blocks can have their redstone sensitivity, activity, or other behaviors toggled on or off by shift-right-clicking them with the Staff of Attunement.
 
 ## Enlightened Amulet
 
