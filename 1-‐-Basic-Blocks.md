@@ -73,7 +73,7 @@ To make things more intuitive for the player, the _base level_ cost is also show
 
 ## Molecular Metamorpher
 
-The Molecular Metamorpher uses beams of Cognitium to transform materials into different substances. In order to function, it must be bound to a nearby Experience Obelisk by means of a Staff of Attunement.
+The Molecular Metamorpher uses focused beams of Cognitium to transform materials into different substances. In order to function, it must be bound to a nearby Experience Obelisk by means of a Staff of Attunement.
 
 ![metamorpher gif](https://i.imgur.com/J3w8jfl.gif)
 
