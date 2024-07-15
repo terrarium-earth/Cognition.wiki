@@ -19,7 +19,7 @@ The following fluids are supported by default:
 - Experience (Sophisticated Backpacks)
 - XP Juice (EnderIO) 
 
-You can modify this list in the config file. 
+You can modify this list in the [config file](https://github.com/terrarium-earth/Cognition/wiki#important-notes). 
 
 **GUI**
 
