@@ -44,7 +44,7 @@ Additionally, the amulet can be worn in the necklace slot if Curios API is insta
 
 ## Bibliophages
 
-See Experience Generation. 
+See [Experience Generation](https://github.com/terrarium-earth/Cognition/wiki/3-%E2%80%90-Experience-Generation#bibliophages). 
 
 ## Forgotten Dust
 
