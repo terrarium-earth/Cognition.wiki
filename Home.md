@@ -22,6 +22,12 @@ Please note that this wiki assumes you have JEI or some other recipe viewer inst
 
 **A:** I aim to offer support for at least one version from each of the three latest major Minecraft updates. This is currently 1.20.1, 1.19.2, and 1.18.2. If a version has not been supported yet it is either because I haven't had time to work on it, or because the player base for that particular version just isn't there. I will not backport or maintain older versions.
 
+##A Word on XP Costs in this Mod
+
+As you know, the minecraft experience system is non-linear, and levels take more and more XP to fill up the higher you go. As such, to make things simple, the dispeller and all upcoming XP-consuming blocks will have costs measured in points (unless otherwise mentioned). 
+
+To make things more intuitive for the player, the _base level_ cost is also shown. This is the amount of levels you would have if you started at 0 experience levels, and gained that prescribed amount of points. For instance, 1395 XP would be equivalent to 30 base levels. Unlike regular costs in vanilla minecraft like in the enchanting table or anvil, base level costs are absolute and _do not scale_ with however much XP is on your person. Something with a 30 base level cost would cost you 1395 XP regardless of whether you have 50 levels or a 100 levels in your XP bar. 
+
 ## Mod Pages
 - [Curseforge](https://legacy.curseforge.com/minecraft/mc-mods/experience-obelisk)
 - [Modrinth](https://modrinth.com/mod/experience-obelisk)
