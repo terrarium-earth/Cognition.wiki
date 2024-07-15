@@ -2,7 +2,7 @@
 
 **Bibliophages** are tiny mechanical creatures that digest books, releasing the stored knowledge as XP in the process. Using a bibliophage on a bookshelf will turn it into an infected bookshelf. Infected bookshelves slowly release XP orbs as the bibliophages degrade them, eventually turning into blocks of **Forgotten Dust**. 
 
-[pic of bibliophage]
+![bibliophage](https://i.imgur.com/FsNLwee.png)
 
 While infected, bookshelves undergo the following processes:
 
