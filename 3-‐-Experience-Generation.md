@@ -22,4 +22,4 @@ Infected bookshelves cannot be harvested, even with silk touch. If broken, the b
 
 **Summary of Properties**
 
-![summary of properties](https://i.imgur.com/a7rK2Cj.png)
+![summary of properties](https://i.imgur.com/YkrxCzb.png)
