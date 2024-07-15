@@ -46,6 +46,18 @@ Additionally, the amulet can be worn in the necklace slot if Curios API is insta
 
 See [Experience Generation](https://github.com/terrarium-earth/Cognition/wiki/3-%E2%80%90-Experience-Generation#bibliophages). 
 
+## Bottle o' Daydream
+
+The Bottle o' Daydream contains a powerful relaxant. Upon drinking it, your time since last rest is reset to zero, preventing phantoms from spawning. Night vision is also applied for a few seconds.
+
+![bottle o' daydream](https://i.imgur.com/XF5Gime.png)
+
+## Bottle o' Nightmare
+
+The Bottle o' Daydream contains a powerful deliriant. Upon drinking it, your time since last rest is increased by 20000000 ticks, equivalent to around 10 days in real time. Darkness is also applied for a few seconds. 
+
+![bottle o' nightmare](https://i.imgur.com/lzgAFkF.png)
+
 ## Forgotten Dust
 
 Forgotten dust is a byproduct left behind after Bibliophages have finished consuming a bookshelf. As of now it has no use, except as fuel in a furnace. However, you might not want to throw all of it out just yet as there are uses planned for it in the future. 
