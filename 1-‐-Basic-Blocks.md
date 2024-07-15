@@ -75,15 +75,15 @@ To make things more intuitive for the player, the _base level_ cost is also show
 
 The Molecular Metamorpher uses beams of Cognitium to transform materials into different substances. In order to function, it must be bound to a nearby Experience Obelisk by means of a Staff of Attunement.
 
-[gif of metamorpher]
+![metamorpher gif](https://i.imgur.com/J3w8jfl.gif)
 
 The Molecular Metamorpher has three input slots on the left and one output slot on the right. When a valid recipe is detected, the Metamorpher will drain the requisite amount of Cognitium from the bound Obelisk and initiate the recipe. If the recipe is aborted during processing, for instance by removing one of the ingredients from the input slots, the Cognitium cost will be refunded (if there is space in the Obelisk). 
 
-[picture of main GUI]
+![metamorpher gui](https://i.imgur.com/iMWjiMZ.png)
 
 The Metamorpher comes with the ability to have its redstone sensitivity toggled on or off. When set to Enabled, the Metamorpher will only initiate recipes when a redstone signal is present. When set to Disabled, it will ignore redstone signals. Redstone signals have no effect on recipes that the Metamorpher is already processing. 
 
-[picture of settings GUI]
+![metamorpher settings page](https://i.imgur.com/a6oW9Io.png)
 
 ## Cognitive Material Blocks
 
