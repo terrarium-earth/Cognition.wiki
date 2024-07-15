@@ -71,9 +71,9 @@ The Molecular Metamorpher uses focused beams of Cognitium to transform materials
 
 ![metamorpher gif](https://i.imgur.com/J3w8jfl.gif)
 
-The Molecular Metamorpher has three input slots on the left and one output slot on the right. When a valid recipe is detected, the Metamorpher will drain the requisite amount of Cognitium from the bound Obelisk and initiate the recipe. If the recipe is aborted during processing, for instance by removing one of the ingredients from the input slots, the Cognitium cost will be refunded (if there is space in the Obelisk). 
+The Molecular Metamorpher has three input slots on the left and one output slot on the right. When a valid recipe is detected, the Metamorpher will drain the requisite amount of XP from the bound Obelisk and initiate the recipe. If the recipe is aborted during processing, for instance by removing one of the ingredients from the input slots, the XP cost will be refunded (if there is space in the Obelisk). 
 
-When bound, the Metamorpher will display the amount of Cognitium in the bound obelisk in the bottom right corner.
+When bound, the Metamorpher will display the amount of XP in the bound obelisk in the bottom right corner.
 
 ![metamorpher gui](https://i.imgur.com/iMWjiMZ.png)
 
