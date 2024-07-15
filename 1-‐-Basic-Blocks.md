@@ -79,6 +79,8 @@ The Molecular Metamorpher uses beams of Cognitium to transform materials into di
 
 The Molecular Metamorpher has three input slots on the left and one output slot on the right. When a valid recipe is detected, the Metamorpher will drain the requisite amount of Cognitium from the bound Obelisk and initiate the recipe. If the recipe is aborted during processing, for instance by removing one of the ingredients from the input slots, the Cognitium cost will be refunded (if there is space in the Obelisk). 
 
+When bound, the Metamorpher will display the amount of Cognitium in the bound obelisk in the bottom right corner.
+
 ![metamorpher gui](https://i.imgur.com/iMWjiMZ.png)
 
 The Metamorpher comes with the ability to have its redstone sensitivity toggled on or off. When set to Enabled, the Metamorpher will only initiate recipes when a redstone signal is present. When set to Disabled, it will ignore redstone signals. Redstone signals have no effect on recipes that the Metamorpher is already processing. 
