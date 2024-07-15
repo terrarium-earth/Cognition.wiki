@@ -71,6 +71,20 @@ As you know, the minecraft experience system is non-linear, and levels take more
 
 To make things more intuitive for the player, the _base level_ cost is also shown. This is the amount of levels you would have if you started at 0 experience levels, and gained that prescribed amount of points. For instance, 1395 XP would be equivalent to 30 base levels. Unlike regular costs in vanilla minecraft like in the enchanting table or anvil, base level costs are absolute and _do not scale_ with however much XP is on your person. Something with a 30 base level cost would cost you 1395 XP regardless of whether you have 50 levels or a 100 levels in your XP bar. 
 
+## Molecular Metamorpher
+
+The Molecular Metamorpher uses beams of Cognitium to transform materials into different substances. In order to function, it must be bound to a nearby Experience Obelisk by means of a Staff of Attunement.
+
+[gif of metamorpher]
+
+The Molecular Metamorpher has three input slots on the left and one output slot on the right. When a valid recipe is detected, the Metamorpher will drain the requisite amount of Cognitium from the bound Obelisk and initiate the recipe. If the recipe is aborted during processing, for instance by removing one of the ingredients from the input slots, the Cognitium cost will be refunded (if there is space in the Obelisk). 
+
+[picture of main GUI]
+
+The Metamorpher comes with the ability to have its redstone sensitivity toggled on or off. When set to Enabled, the Metamorpher will only initiate recipes when a redstone signal is present. When set to Disabled, it will ignore redstone signals. Redstone signals have no effect on recipes that the Metamorpher is already processing. 
+
+[picture of settings GUI]
+
 ## Cognitive Material Blocks
 
 Cognitive Alloy and Cognitive Crystal can be crafted into blocks for more compact storage. Aside from that, these blocks are also blast resistant, and can be used as beacon bases. 
