@@ -18,7 +18,7 @@ While infected, bookshelves undergo the following processes:
 
 Apart from vanilla bookshelves, bibliophages can also feed on **enchanted bookshelves** and **archiver's bookshelves**. Enchanted bookshelves produce four times as much XP before decaying. Archiver's bookshelves produce three times as much XP, but at a slower rate. 
 
-Infected bookshelves cannot be harvested, even with silk touch. If broken, the bookshelf will drop a random amount of XP proportional to its remaining durability. However, this amount will be far less than its expected lifetime production would otherwise yield. It will also drop 1 forgotten dust.
+Infected bookshelves cannot be harvested, even with silk touch. If broken, the bookshelf will drop a random amount of XP proportional to its remaining durability. However, this amount will be far less than its lifetime production would otherwise yield. It will also drop 1 forgotten dust.
 
 Lastly, infected bookshelves can be disabled and enabled by shift-right-clicking with a Staff of Attunement. Disabled bookshelves will not produce XP, infect adjacent bookshelves, or decay.
 
