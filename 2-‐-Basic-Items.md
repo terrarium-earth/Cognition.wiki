@@ -54,7 +54,7 @@ The Bottle o' Daydream contains a powerful relaxant. Upon drinking it, your time
 
 ## Bottle o' Nightmare
 
-The Bottle o' Daydream contains a powerful deliriant. Upon drinking it, your time since last rest is increased by 20000000 ticks, equivalent to around 10 days in real time. This results in a ~99.6% chance of phantoms spawning the following night. Darkness is also applied for a few seconds. 
+The Bottle o' Nightmare contains a powerful deliriant. Upon drinking it, your time since last rest is increased by 20000000 ticks, equivalent to around 10 days in real time. This results in a ~99.6% chance of phantoms spawning the following night. Darkness is also applied for a few seconds. 
 
 ![bottle o' nightmare](https://i.imgur.com/lzgAFkF.png)
 
