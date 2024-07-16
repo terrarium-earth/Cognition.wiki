@@ -37,7 +37,7 @@ Setting the obelisk capacity above the default of 100 kB is not recommended. Whe
 
 ## Experience Fountain
 
-The **Experience Fountain** is a device that dispenses experience orbs from its top surface. This device needs to be bound to a nearby Obelisk by means of a [Staff of Attunement](https://github.com/terrarium-earth/Experience-Obelisk/wiki/3-%E2%80%90-Basic-Items#staff-of-attunement) in order to function. The fountain will deduct experience from the bound obelisk as it does so. The Fountain has four modes of operation:
+The **Experience Fountain** is a device that dispenses experience orbs from its top surface. This device needs to be bound to a nearby Obelisk by means of a [Staff of Attunement](https://github.com/terrarium-earth/Cognition/wiki/2-%E2%80%90-Basic-Items#staff-of-attunement) in order to function. The fountain will deduct experience from the bound obelisk as it does so. The Fountain has four modes of operation:
 - Slow (4 xp / second)
 - Moderate (40 xp / second)
 - Fast (400 xp / second)
