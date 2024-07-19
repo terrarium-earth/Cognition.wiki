@@ -1,1 +1,21 @@
-ppp
+## Enlightened Amulet
+
+The **Enlightened Amulet** is an item that, when active, vacuums up all XP orbs in a set radius and combines them into a single orb at the player's position. This makes collecting large amounts of orbs far faster, and allows you to collect orbs through solid blocks.
+
+The amulet is active anywhere in your inventory and can be activated and inactivated by shift-right-clicking while it is in your hand. The default range of the amulet is 8 blocks but this can be edited in the config file.
+
+![enlightened amulet](https://files.catbox.moe/3lveu5.png)
+
+Additionally, the amulet can be worn in the necklace slot if Curios API is installed.
+
+## Bottle o' Daydream
+
+The Bottle o' Daydream contains a powerful relaxant. Upon drinking it, your time since last rest is reset to zero, preventing phantoms from spawning. Night vision is also applied for a few seconds.
+
+![bottle o' daydream](https://i.imgur.com/XF5Gime.png)
+
+## Bottle o' Nightmare
+
+The Bottle o' Nightmare contains a powerful deliriant. Upon drinking it, your time since last rest is increased by 20000000 ticks, equivalent to around 10 days in real time. This results in a ~99.6% chance of phantoms spawning the following night. Darkness is also applied for a few seconds. 
+
+![bottle o' nightmare](https://i.imgur.com/lzgAFkF.png)
