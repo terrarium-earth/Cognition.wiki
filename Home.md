@@ -10,7 +10,7 @@ Cognition requires [geckolib 3](https://modrinth.com/mod/geckolib) for 1.18.2 an
 
 📌 The **config file** is named "experienceobelisk-common.toml" and can be found in the config folder of your modpack.
 
-Please note that this wiki assumes you have JEI or some other recipe viewer installed. Crafting recipes will not be provided for blocks or items added by the mod. 
+This wiki assumes you have a recipe viewer mod installed. Do note that as of v2.2.0, Metamorpher recipes are only supported by JEI.
 
 ## FAQ
 
