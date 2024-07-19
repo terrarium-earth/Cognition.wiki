@@ -4,13 +4,13 @@
 
 ## Important Notes 
 
-Cognition requires [geckolib 3](https://modrinth.com/mod/geckolib) for 1.18.2 and 1.19.2 versions, and [geckolib 4](https://modrinth.com/mod/geckolib/version/4.2.1) for 1.20.1. You may also want to install [Curios API](https://modrinth.com/mod/curios); this is an optional dependency that allows you to wear items from this mod in Curios slots. 
+📌 Cognition requires [geckolib 3](https://modrinth.com/mod/geckolib) for 1.18.2 and 1.19.2 versions, and [geckolib 4](https://modrinth.com/mod/geckolib/version/4.2.1) for 1.20.1. You may also want to install [Curios API](https://modrinth.com/mod/curios); this is an optional dependency that allows you to wear items from this mod in Curios slots. 
 
 📌 For backward compatibility, the **mod id remains "experienceobelisk"**, which is to say, should you need to obtain the IDs for anything in the game, they will be in the format "experienceobelisk:item_or_block_id". 
 
 📌 The **config file** is named "experienceobelisk-common.toml" and can be found in the config folder of your modpack.
 
-This wiki assumes you have a recipe viewer mod installed. Do note that as of v2.2.0, Metamorpher recipes are only supported by JEI.
+📌 This wiki assumes you have a recipe viewer mod installed. Do note that as of v2.2.0, Metamorpher recipes are only supported by JEI.
 
 ## FAQ
 
