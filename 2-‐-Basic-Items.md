@@ -22,7 +22,7 @@ Certain blocks, such as the accelerators, can be rotated by right-clicking them 
 
 **Toggling Behavior**
 
-Certain blocks can have their redstone sensitivity, activity, or other behaviors toggled on or off by shift-right-clicking them with the Staff of Attunement.
+Other blocks may have their redstone sensitivity, activity, or other behaviors toggled on or off by shift-right-clicking them with the Staff of Attunement.
 
 ## Cognitive Toolset
 
