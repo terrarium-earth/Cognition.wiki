@@ -1,11 +1,3 @@
-## Cognitive Toolset
-
-Cognitive tools give you +1 extra entity and block reach. They also have the same attack damage and mining speed as diamond tools. However, they have the same mining level as iron tools (meaning you can't collect obsidian with them), and about half the durability of diamond tools.
-
-These are crafted by smithing iron tools with Cognitive Alloy with an Astute Assembly as a template.
-
-![cognitive toolset](https://files.catbox.moe/ufs1f1.png)
-
 ## Staff of Attunement
 
 The **Staff of Attunement** is a handheld multitool used for manipulating blocks in this mod. 
@@ -31,6 +23,14 @@ Certain blocks, such as the accelerators, can be rotated by right-clicking them 
 **Toggling Behavior**
 
 Certain blocks can have their redstone sensitivity, activity, or other behaviors toggled on or off by shift-right-clicking them with the Staff of Attunement.
+
+## Cognitive Toolset
+
+Cognitive tools give you +1 extra entity and block reach. They also have the same attack damage and mining speed as diamond tools. However, they have the same mining level as iron tools (meaning you can't collect obsidian with them), and about half the durability of diamond tools.
+
+These are crafted by smithing iron tools with Cognitive Alloy with an Astute Assembly as a template.
+
+![cognitive toolset](https://files.catbox.moe/ufs1f1.png)
 
 ## Bibliophages
 
