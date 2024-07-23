@@ -10,7 +10,7 @@
 
 📌 The **config file** is named "experienceobelisk-common.toml" and can be found in the config folder of your modpack.
 
-📌 This wiki assumes you have a recipe viewer mod installed. Do note that as of v2.2.0, Metamorpher recipes are only supported by JEI.
+📌 This wiki assumes you have a recipe viewer mod installed. Do note that as of v2.2.1, the viewing of Metamorpher recipes is only supported by JEI.
 
 ## FAQ
 
