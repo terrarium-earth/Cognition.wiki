@@ -18,9 +18,16 @@
 
 **A:** I would like to support fabric, but the current priority for me now is adding content to the mod. If a fabric port were to come, it would not be in the near future.
 
-**Q:** When will the mod be released for version 1.x.x?
+**Q:** When will update 2.x.x be released for version 1.x.x?
 
-**A:** I aim to offer support for at least one version from each of the three latest major Minecraft updates. This is currently 1.20.1, 1.19.2, and 1.18.2. If a version has not been supported yet it is either because I haven't had time to work on it, or because the player base for that particular version just isn't there. I will not backport or maintain older versions.
+**A:** As of currently, these are the statuses for each minecraft version:
+
+- 1.20.1 -- v2.2.1 released
+- 1.19.2 -- v2.2.1 port in progress
+- 1.21.1 -- considering
+- 1.18.2 -- considering, but most likely will not be updated past v2.0.4
+
+As for older versions of Minecraft, it is very likely that I will not be able to update or maintain them. 
 
 ## A Word on XP Costs in this Mod
 
