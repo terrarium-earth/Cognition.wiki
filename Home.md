@@ -20,7 +20,7 @@
 
 **Q:** When will update 2.x.x be released for version 1.x.x?
 
-**A:** As of currently, these are the statuses for each minecraft version:
+**A:** As of currently, these are the statuses of ports for each minecraft version:
 
 - 1.20.1 -- v2.2.1 released
 - 1.19.2 -- v2.2.1 port in progress
