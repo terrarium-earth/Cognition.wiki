@@ -24,7 +24,7 @@
 
 - 1.20.1 -- v2.2.1 released
 - 1.19.2 -- v2.2.1 port in progress
-- 1.21.1 -- considering
+- 1.21.x -- considering
 - 1.18.2 -- considering, but most likely will not be updated past v2.0.4
 
 As for older versions of Minecraft, it is very likely that I will not be able to update or maintain them. 
