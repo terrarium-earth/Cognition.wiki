@@ -27,7 +27,7 @@
 - 1.21.x -- considering
 - 1.18.2 -- considering, but most likely will not be updated past v2.0.4
 
-As for older versions of Minecraft, it is very likely that I will not be able to update or maintain them. 
+As for older versions of Minecraft, it is very likely that I will not be able to update or maintain this mod for them.
 
 ## A Word on XP Costs in this Mod
 
