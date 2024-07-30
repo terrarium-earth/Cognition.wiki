@@ -22,13 +22,11 @@ Infected bookshelves cannot be harvested, even with silk touch. If broken, the b
 
 Lastly, infected bookshelves can be disabled and enabled by shift-right-clicking with a Staff of Attunement. Disabled bookshelves will not produce XP, infect adjacent bookshelves, or decay.
 
-## Notice: As of v2.2.2, these properties are no longer up-to-date
-
 **Summary of Properties**
 
 | Block | Orb Value | Avg Spawn Delay | Avg XP/s | Spawns | Avg Lifespan | Total XP generated |
 | ----- | --------- | --------------- | -------- | ------ | ------------ | ------------------ |
-| Infected Bookshelf | 12 | 120 ticks (6s) | 2 | 100 | 600s (10min) | 1200 (28Lv) |
-| Infected Archiver's Bookshelf | 24 | 160 ticks (8s) | 3 | 150 | 1200s (20min) | 3600 (43Lv) |
-| Infected Enchanted Bookshelf | 48 | 120 ticks (6s) | 8 | 100 | 600s (10min) | 4800 (48Lv) |
+| Infected Bookshelf | 6 | 200 ticks (10s) | 0.6 | 100 | 1000s (17min) | 600 (28Lv) |
+| Infected Archiver's Bookshelf | 6 | 200 ticks (10s) | 0.6 | 200 | 2000s (33min) | 1200 (43Lv) |
+| Infected Enchanted Bookshelf | 12 | 200 ticks (10s) | 1.2 | 200 | 2000s (33min) | 2400 (48Lv) |
 
