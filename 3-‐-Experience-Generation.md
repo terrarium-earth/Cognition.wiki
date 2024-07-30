@@ -8,7 +8,7 @@ While infected, bookshelves undergo the following processes:
 
 1. XP production – works similarly to mob spawner mechanics. Bookshelves have a minimum and maximum spawn delay. Upon being placed, the bookshelf generates a random number between the two bounds and waits for that number of ticks, before producing an XP orb. The delay then resets and the process repeats
 
-2. Infection – Infected bookshelves can infect other bookshelves adjacent to (directly touching) them. Every second, a given infected bookshelf has a 2.5% chance to infect one adjacent bookshelf, if there are any present, converting it into another infected bookshelf.
+2. Infection – Infected bookshelves can infect other bookshelves adjacent to (directly touching) them. Every second, a given infected bookshelf has a 2.2% chance to infect one adjacent bookshelf, if there are any present, converting it into another infected bookshelf.
 
 3. Decay – Each infected bookshelf has a set durability. Every time an infected bookshelf produces an XP orb, its decay value is incremented. When its decay value becomes equal to its durability, the bookshelf decays into a block of Forgotten Dust.
 
