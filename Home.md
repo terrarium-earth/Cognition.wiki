@@ -14,18 +14,17 @@
 
 ## FAQ
 
-**Q:** Any plans for a fabric port?
+**Q:** Any plans for a Fabric port?
 
-**A:** I would like to support fabric, but the current priority for me now is adding content to the mod. If a fabric port were to come, it would not be in the near future.
+**A:** Given the recent release of a stable version of NeoForge for 1.21, I have decided that this project will be released on **NeoForge only** from 1.21 onwards. Unfortunately, this means that this mod will not be ported to Fabric for present and prior Minecraft versions.
 
 **Q:** When will update 2.x.x be released for version 1.x.x?
 
 **A:** As of currently, these are the statuses of ports for each minecraft version:
 
-- 1.20.1 -- v2.2.1 released
-- 1.19.2 -- v2.2.1 port in progress
-- 1.21.x -- considering
-- 1.18.2 -- considering, but most likely will not be updated past v2.0.4
+- 1.20.1 -- v2.2.2 released
+- 1.19.2 -- v2.2.2 released
+- 1.21.x -- Not yet started
 
 As for older versions of Minecraft, it is very likely that I will not be able to update or maintain this mod for them.
 
