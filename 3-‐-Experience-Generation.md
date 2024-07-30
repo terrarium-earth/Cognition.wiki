@@ -22,6 +22,7 @@ Infected bookshelves cannot be harvested, even with silk touch. If broken, the b
 
 Lastly, infected bookshelves can be disabled and enabled by shift-right-clicking with a Staff of Attunement. Disabled bookshelves will not produce XP, infect adjacent bookshelves, or decay.
 
+Notice: As of v2.2.2, these properties are no longer up-to-date
 **Summary of Properties**
 
 | Block | Orb Value | Avg Spawn Delay | Avg XP/s | Spawns | Avg Lifespan | Total XP generated |
