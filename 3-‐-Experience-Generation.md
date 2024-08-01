@@ -30,3 +30,6 @@ Lastly, infected bookshelves can be disabled and enabled by shift-right-clicking
 | Infected Archiver's Bookshelf | 6 | 200 ticks (10s) | 0.6 | 200 | 2000s (33min) | 1200 (43Lv) |
 | Infected Enchanted Bookshelf | 12 | 200 ticks (10s) | 1.2 | 200 | 2000s (33min) | 2400 (48Lv) |
 
+## Future Plans
+
+Bibliophages are intended to be an early-game alternative to mob-dependent XP farms. In the future, I intend to introduce ways to enhance Bibliophage XP generation as well as other more powerful methods of XP generation.
