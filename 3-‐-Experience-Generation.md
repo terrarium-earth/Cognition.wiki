@@ -26,9 +26,9 @@ Lastly, infected bookshelves can be disabled and enabled by shift-right-clicking
 
 | Block | Orb Value | Avg Spawn Delay | Avg XP per second | Spawns | Avg Lifespan | Total XP generated |
 | ----- | --------- | --------------- | -------- | ------ | ------------ | ------------------ |
-| Infected Bookshelf | 6 | 200 ticks (10s) | 0.6 | 100 | 1000s (17min) | 600 (28Lv) |
-| Infected Archiver's Bookshelf | 6 | 200 ticks (10s) | 0.6 | 200 | 2000s (33min) | 1200 (43Lv) |
-| Infected Enchanted Bookshelf | 12 | 200 ticks (10s) | 1.2 | 200 | 2000s (33min) | 2400 (48Lv) |
+| Infected Bookshelf | 6 | 200 ticks (10s) | 0.6 | 100 | 1000s (17min) | 600 (20Lv) |
+| Infected Archiver's Bookshelf | 6 | 200 ticks (10s) | 0.6 | 200 | 2000s (33min) | 1200 (28Lv) |
+| Infected Enchanted Bookshelf | 12 | 200 ticks (10s) | 1.2 | 200 | 2000s (33min) | 2400 (37Lv) |
 
 ## Future Plans
 
