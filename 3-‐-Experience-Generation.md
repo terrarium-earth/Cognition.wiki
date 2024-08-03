@@ -12,8 +12,6 @@ While infected, bookshelves undergo the following processes:
 
 3. Decay – Each infected bookshelf has a set durability. Every time an infected bookshelf produces an XP orb, its decay value is incremented. When its decay value becomes equal to its durability, the bookshelf decays. Prior to update v2.2.3, infected bookshelves decayed into Forgotten Dust blocks. From update v2.2.3 onwards, infected bookshelves will drop 4x Forgotten Dust upon decaying.
 
-![bookshelves](https://i.imgur.com/5p9ViDe.png)
-
 **Other Mechanics**
 
 Apart from vanilla bookshelves, bibliophages can also feed on **archiver's bookshelves** and **enchanted bookshelves**. Archiver's bookshelves take twice as long to decay as ordinary bookshelves. Enchanted bookshelves take twice as long to decay as well, and produce orbs that are twice the value. 
@@ -21,6 +19,10 @@ Apart from vanilla bookshelves, bibliophages can also feed on **archiver's books
 Infected bookshelves cannot be harvested, even with silk touch. If broken, the bookshelf will drop a random amount of XP proportional to its remaining durability. However, this amount will be far less than its lifetime production would otherwise yield. It will also drop 1 forgotten dust.
 
 Lastly, infected bookshelves can be disabled and enabled by shift-right-clicking with a Staff of Attunement. Disabled bookshelves will not produce XP, infect adjacent bookshelves, or decay.
+
+![bookshelves](https://github.com/user-attachments/assets/cfb50b2a-3078-42a8-88ac-ff38562024bf)
+
+*Vanilla, Archiver's and Enchanted bookshelves (top), their infected counterparts (bottom), and Forgotten Dust*
 
 **Summary of Properties**
 
