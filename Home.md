@@ -32,7 +32,7 @@ As for older Minecraft versions, I will not be able to update, maintain or backp
 
 As you know, the minecraft experience system is non-linear, and levels take more and more XP to fill up the higher you go. As such, to make things simple, the dispeller and all upcoming XP-consuming blocks will have costs measured in points (unless otherwise mentioned). 
 
-To make things more intuitive for the player, the _base level_ cost is also shown. This is the amount of levels you would have if you started at 0 experience levels, and gained that prescribed amount of points. For instance, 1395 XP would be equivalent to 30 base levels. Unlike regular costs in vanilla minecraft like in the enchanting table or anvil, base level costs are absolute and _do not scale_ with however much XP is on your person. Something with a 30 base level cost would cost you 1395 XP regardless of whether you have 50 levels or a 100 levels in your XP bar. 
+To make things more intuitive for the player, the _absolute level_ cost is also shown. This is the amount of levels you would have if you started at 0 experience levels, and gained that prescribed amount of points. For instance, 1395 XP would be equivalent to 30 base levels. Unlike regular costs in vanilla minecraft like in the enchanting table or anvil, absolute level costs _do not scale_ with however much XP is on your person. Something with a 30 absolute level cost would cost you 1395 XP regardless of whether you have 50 levels or a 100 levels in your XP bar. 
 
 ## Mod Pages
 - [Curseforge](https://legacy.curseforge.com/minecraft/mc-mods/experience-obelisk)
