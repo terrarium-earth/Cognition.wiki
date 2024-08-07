@@ -22,8 +22,8 @@
 
 **A:** As of currently, these are the statuses of ports for each minecraft version:
 
-- 1.19.2 -- v2.2.3 released
-- 1.20.1 -- v2.2.3 released
+- 1.19.2 -- v2.2.4 released
+- 1.20.1 -- v2.2.4 released
 - 1.21.x -- Not yet started
 
 As for older Minecraft versions, I will not be able to update, maintain or backport this mod to them. Existing releases (such as 1.18.2) will remain available to download, but they will not be updated past their current mod version. 
