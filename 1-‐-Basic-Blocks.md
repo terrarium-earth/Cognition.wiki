@@ -67,7 +67,7 @@ However, should you want to, the Precision Dispeller can be bound to an Obelisk 
 
 ## Molecular Metamorpher
 
-The Molecular Metamorpher uses focused beams of Cognitium to transform materials into different substances. In order to function, it must be bound to a nearby Experience Obelisk by means of a [Staff of Attunement](https://github.com/terrarium-earth/Cognition/wiki/2-%E2%80%90-Basic-Items#staff-of-attunement).
+The Molecular Metamorpher uses focused beams of Cognitium to infuse materials with experience, transforming them into different substances in the process. In order to function, it must be bound to a nearby Experience Obelisk by means of a [Staff of Attunement](https://github.com/terrarium-earth/Cognition/wiki/2-%E2%80%90-Basic-Items#staff-of-attunement).
 
 ![metamorpher gif](https://i.imgur.com/J3w8jfl.gif)
 
