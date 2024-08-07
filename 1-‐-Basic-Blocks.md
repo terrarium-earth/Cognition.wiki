@@ -75,7 +75,7 @@ The Molecular Metamorpher has three input slots on the left and one output slot 
 
 Items can be transferred into the input slots through any of the four sides (north, south, east, west). Output items can be removed through the bottom face of the Metamorpher. The top face, where the emitter is, is not usable for item transport.
 
-When bound, the Metamorpher will display the amount of XP in the bound obelisk in the bottom right corner. 
+When bound, the Metamorpher will display the number of XP levels in the bound obelisk in the bottom right corner. 
 
 ![metamorpher gui](https://i.imgur.com/iMWjiMZ.png)
 
