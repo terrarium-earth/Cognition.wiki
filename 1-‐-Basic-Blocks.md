@@ -73,6 +73,8 @@ The Molecular Metamorpher uses focused beams of Cognitium to transform materials
 
 The Molecular Metamorpher has three input slots on the left and one output slot on the right. When a valid recipe is detected, the Metamorpher will drain the requisite amount of XP from the bound Obelisk and initiate the recipe. If the recipe is aborted during processing, for instance by removing one of the ingredients from the input slots, the XP cost will be refunded (if there is space in the Obelisk). 
 
+Items can be transferred into the input slots through any of the four sides (north, south, east, west). Output items can be removed through the bottom face of the Netamorpher. The top face, where the emitter is, is not usable for item transport.
+
 When bound, the Metamorpher will display the amount of XP in the bound obelisk in the bottom right corner.
 
 ![metamorpher gui](https://i.imgur.com/iMWjiMZ.png)
