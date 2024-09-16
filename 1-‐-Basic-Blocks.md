@@ -83,6 +83,8 @@ The Metamorpher comes with the ability to have its redstone sensitivity toggled 
 
 ![metamorpher settings page](https://i.imgur.com/a6oW9Io.png)
 
+Apart from ordinary recipes, the Metamorpher also allows you to change the item name formatting of any item. The item name color may be changed using a dye item and a nametag, while the item formatting may be changed using selected special items and a nametag (view recipes in JEI for more info). Do note that these recipes, unlike other Metamorpher recipes, are shaped. This is to say that the ingredients have to be in the correct slots.
+
 ## Cognitive Material Blocks
 
 Cognitive Alloy and Cognitive Crystal can be crafted into blocks for more compact storage. Aside from that, these blocks are also blast resistant, and can be used as beacon bases. 
