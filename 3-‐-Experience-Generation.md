@@ -20,7 +20,7 @@ While vanilla bookshelves give enchantment tables 1.0 power, Archiver's bookshel
 
 Infected bookshelves cannot be harvested, even with silk touch. If broken, the bookshelf will drop a random amount of XP proportional to its remaining durability. However, this amount will be far less than its lifetime production would otherwise yield. It will also drop 1 forgotten dust.
 
-Lastly, infected bookshelves can be disabled and enabled by shift-right-clicking with a Staff of Attunement. Disabled bookshelves will not produce XP, infect adjacent bookshelves, or decay. The status of a bookshelf and its remaining lifetime can be queried by right-clicking with the staff.
+Lastly, infected bookshelves can have their redstone sensitivity toggled by shift-right-clicking with a Staff of Attunement. Disabled bookshelves will not produce XP, infect adjacent bookshelves, or decay. The status of a bookshelf and its remaining lifetime can be queried by right-clicking with the staff.
 
 ![bookshelves](https://github.com/user-attachments/assets/cfb50b2a-3078-42a8-88ac-ff38562024bf)
 
