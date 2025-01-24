@@ -31,7 +31,7 @@ The settings page contains options to modify the radius of the XP orb vacuum fun
 
 ![picture of obelisk settings GUI](https://files.catbox.moe/v2xi86.png)
 
-**Known Issues**
+**⚠️ Known Issues**
 
 Setting the obelisk capacity above the default of 100 kB is not recommended. When the obelisk capacity is set above the default, you may encounter a bug where a small amount of XP is lost or duplicated when transferring large volumes of XP in or out. This is a consequence of [MC-271084](https://bugs.mojang.com/browse/MC-271084), and only applies to using the GUI (piping it around is fine). 
 
