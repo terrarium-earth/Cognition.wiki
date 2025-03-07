@@ -28,6 +28,12 @@ Fluorescent Jelly is a delicious jelly made by infusing fruits with Cognitium. I
 
 ## Flagons
 
-Flagons allow you to place and erase blocks of liquid for an XP cost. 
+Flagons allow you to place and erase blocks of liquid for an XP cost. Their properties are as follows:
+
+| Item | Action | XP cost (Points) | XP cost (Levels) | Cooldown |
+| ----- | --------- | --------------- | -------- | ------ |
+| A | B | C | D | E |
+| A | B | C | D | E |
+| A | B | C | D | E |
 
 
