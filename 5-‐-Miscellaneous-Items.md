@@ -26,14 +26,14 @@ Fluorescent Jelly is a delicious jelly made by infusing fruits with Cognitium. I
 
 ![fluorescent jelly](https://github.com/user-attachments/assets/7e1fc379-f506-4104-a1f4-f48993bb9b82)
 
-## Flagons
+## Flasks of Power
 
-Flagons allow you to place and erase blocks of liquid for an XP cost. Their properties are as follows:
+Flasks of Power allow you to place and erase blocks of liquid for an XP cost. Their properties are as follows:
 
-| Item | Action | XP cost (Points) | XP cost (Levels) | Cooldown |
+| Item | Action | XP cost (Points) | XP cost (Levels) | Cooldown (Ticks) |
 | ----- | --------- | --------------- | -------- | ------ |
-| A | B | C | D | E |
-| A | B | C | D | E |
-| A | B | C | D | E |
+| Flask of Poseidon | Places a block of water | 16 | 2 | 10 |
+| Flask of Hades | Places a block of lava | 160 | 10 | 80 |
+| Flask of Chaos | Erases a block of liquid | 7 | 1 | 8 |
 
 
