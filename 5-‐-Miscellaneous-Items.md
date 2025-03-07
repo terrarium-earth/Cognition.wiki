@@ -26,9 +26,8 @@ Fluorescent Jelly is a delicious jelly made by infusing fruits with Cognitium. I
 
 ![fluorescent jelly](https://github.com/user-attachments/assets/7e1fc379-f506-4104-a1f4-f48993bb9b82)
 
-## Flagon of Poseidon
+## Flagons
 
-## Flagon of Hades
+Flagons allow you to place and erase blocks of liquid for an XP cost. 
 
-## Flagon of Chaos
- 
+
