@@ -32,6 +32,10 @@ These are crafted by smithing iron tools with Cognitive Alloy with an Astute Ass
 
 ![cognitive toolset](https://files.catbox.moe/ufs1f1.png)
 
+## Cognitive Rod & Cognitive Shears
+
+These tools are exactly the same in function as their vanilla equivalent, except with extra reach similar to the rest of the Cognitive set. They also come with far greater durability than their vanilla counterparts. 
+
 ## Bibliophages
 
 See [Experience Generation](https://github.com/terrarium-earth/Cognition/wiki/3-%E2%80%90-Experience-Generation#bibliophages). 
