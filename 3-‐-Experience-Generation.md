@@ -34,6 +34,13 @@ Lastly, infected bookshelves can have their redstone sensitivity toggled by shif
 | Infected Archiver's Bookshelf | 6 | 200 | 1200 (28Lv) | 200 ticks (10s) | 0.6 | 2000s (33min) |
 | Infected Enchanted Bookshelf | 12 | 200 | 2400 (37Lv) | 200 ticks (10s) | 1.2 | 2000s (33min) |
 
-## Future Plans
+## Agar Blocks
 
-Bibliophages are intended to be an early-game alternative to mob-dependent XP farms. In the future, I intend to introduce ways to enhance Bibliophage XP generation as well as other more powerful methods of XP generation.
+Agar blocks serve as a permanent source of Bibliophages, removing the need to craft them continuously if your bookshelf supply is inconsistent. Apart from that, when placed next to Infected Bookshelves, Agar blocks may also exert special effects on the bookshelves directly adjacent to them. 
+
+⚠️ These changes will be live from v2.3.1 onwards.
+- **Nutrient Agar** — Every second, has a 0.5% chance to infect one adjacent bookshelf. 
+- **Insightful Agar** — Reduces the spawn delay of adjacent bookshelves by 25%. Every second, has a 1% chance to infect one adjacent bookshelf. 
+- **Extravagant Agar** — Increases the orb value of adjacent bookshelves by 25%. Every second, has a 2% chance to infect one adjacent bookshelf. 
+
+The effects of Insightful Agar and Extravagant Agar blocks do not stack with blocks of the same type. For example, if a bookshelf is placed between two Insightful Agar blocks, the spawn delay reduction will remain at 25%. However, Insightful and Extravagant agar blocks may stack with one another. For example, if a bookshelf is placed between an Insightful Agar block and an Extravagant Agar block, it will receive both the spawn delay reduction of 25% and the 25% orb value boost. 
