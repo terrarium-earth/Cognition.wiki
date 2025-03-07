@@ -25,4 +25,10 @@ The Bottle o' Nightmare contains a powerful deliriant. Upon drinking it, your ti
 Fluorescent Jelly is a delicious jelly made by infusing fruits with Cognitium. It restores 5 hunger points (2.5 hunger bars) when eaten, and can be eaten instantly, making it useful as a food source during time-sensitive situations.
 
 ![fluorescent jelly](https://github.com/user-attachments/assets/7e1fc379-f506-4104-a1f4-f48993bb9b82)
+
+## Flagon of Poseidon
+
+## Flagon of Hades
+
+## Flagon of Chaos
  
