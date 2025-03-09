@@ -40,7 +40,7 @@ Agar blocks serve as a permanent source of Bibliophages, removing the need to cr
 
 ⚠️ These changes will be live from v2.3.1 onwards.
 - **Nutrient Agar** — Every second, has a 0.5% chance to infect one adjacent bookshelf. 
-- **Insightful Agar** — Reduces the spawn delay of adjacent bookshelves by 25%. Every second, has a 1% chance to infect one adjacent bookshelf. 
-- **Extravagant Agar** — Increases the orb value of adjacent bookshelves by 25%. Every second, has a 2% chance to infect one adjacent bookshelf. 
+- **Insightful Agar** — Reduces the spawn delay of adjacent bookshelves by 30%. Every second, has a 1% chance to infect one adjacent bookshelf. 
+- **Extravagant Agar** — Increases the orb value of adjacent bookshelves by 30%. Every second, has a 2% chance to infect one adjacent bookshelf. 
 
-The effects of Insightful Agar and Extravagant Agar blocks do not stack with blocks of the same type. For example, if a bookshelf is placed between two Insightful Agar blocks, the spawn delay reduction will remain at 25%. However, Insightful and Extravagant agar blocks may stack with one another. For example, if a bookshelf is placed between an Insightful Agar block and an Extravagant Agar block, it will receive both the spawn delay reduction of 25% and the 25% orb value boost. 
+As of v2.3.1, the boosts to spawn interval and orb value applied by Insightful and Extravagant Agar may stack multiplicatively for a maximum of (1.3)^6 = 4.83x, in the extreme case where a single bookshelf is surrounded on 6 faces by Agar blocks. 
