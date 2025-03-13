@@ -54,7 +54,7 @@ A more detailed summary of properties is as follows:
 | ----- | -------------- | -------------- | ----------------- | ----------- |
 | Nutrient Agar | None | None | None | 0.005 |
 | Insightful Agar | x1.35 | x1.20 | x1.10 | 0.01 |
-| Insightful Agar | x1.35 | x1.20 | x1.10 | 0.02 |
+| Extravagant Agar | x1.35 | x1.20 | x1.10 | 0.02 |
 
 ![image](https://github.com/user-attachments/assets/c0786866-5fb9-4cef-a898-566ba684dd42)
 
