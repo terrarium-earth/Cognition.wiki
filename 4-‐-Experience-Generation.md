@@ -41,7 +41,7 @@ Agar blocks serve as a permanent source of Bibliophages, removing the need to cr
 ![2025-03-13_11 37 05](https://github.com/user-attachments/assets/16b463ac-929d-4016-b4f7-346a77da80be)
 
 From left to right:
-- **Fluorescent Agar** serves as the starting point to craft all other types of Agar blocks. However, it does not have any function on its own. Fluorescent Agar transforms into Nutrient Agar upon being infected repeatedly at least 4 times, either via Bibliophage items or by placing it next to infectious blocks. The infection progress can be checked by right-clicking with a Staff of Attunement.
+- **Fluorescent Agar** serves as the starting point to craft all other types of Agar blocks. However, it does not have any function on its own. Fluorescent Agar transforms into Nutrient Agar upon being infected repeatedly at least 4 times, either via Bibliophage items or by placing it next to infectious blocks such as Infected bookshelves. The infection progress can be checked by right-clicking with a Staff of Attunement.
 - **Nutrient Agar** — Every second, has a 0.5% chance to infect one adjacent bookshelf / fluorescent agar. 
 - **Insightful Agar** — Reduces the spawn delay of surrounding bookshelves. Every second, has a 1% chance to infect one adjacent bookshelf / fluorescent agar. 
 - **Extravagant Agar** — Increases the orb value of surrounding bookshelves. Every second, has a 2% chance to infect one adjacent bookshelf / fluorescent agar. 
