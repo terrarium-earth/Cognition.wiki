@@ -38,7 +38,7 @@ Lastly, infected bookshelves can have their redstone sensitivity toggled by shif
 
 Agar blocks serve as a permanent source of Bibliophages, removing the need to craft them continuously if your bookshelf supply is inconsistent. Apart from that, when placed next to Infected Bookshelves, Agar blocks may also exert special effects on the bookshelves surrounding them.
 
-- **Fluorescent Agar** serves as the starting point to craft all other types of Agar blocks. However, it does not have any function on its own.
+- **Fluorescent Agar** serves as the starting point to craft all other types of Agar blocks. However, it does not have any function on its own. Fluorescent Agar transforms into Nutrient Agar upon being infected repeatedly at least 4 times, either via Bibliophage items or by placing it next to infectious blocks. The infection progress can be checked by right-clicking with a Staff of Attunement
 - **Nutrient Agar** — Every second, has a 0.5% chance to infect one adjacent bookshelf. 
 - **Insightful Agar** — Reduces the spawn delay of surrounding bookshelves. Every second, has a 1% chance to infect one adjacent bookshelf. 
 - **Extravagant Agar** — Increases the orb value of surrounding bookshelves. Every second, has a 2% chance to infect one adjacent bookshelf. 
