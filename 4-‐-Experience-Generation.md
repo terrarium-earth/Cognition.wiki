@@ -48,7 +48,7 @@ From left to right:
 
 Boosts are most powerful when surrounding bookshelves are adjacent to (sharing a face with) the Agar block. A weaker boost is also applied to bookshelves sharing an edge and sharing a vertex. As of v2.3.2, the boosts applied by Insightful and Extravagant Agar stack multiplicatively if you have multiple Agar blocks affecting the same bookshelf.
 
-A more detailed summary of properties is as follows:
+**Summary of Properties**
 
 | Block | Boost to Faces | Boost to Edges | Boost to Vertices | Infectivity |
 | ----- | -------------- | -------------- | ----------------- | ----------- |
