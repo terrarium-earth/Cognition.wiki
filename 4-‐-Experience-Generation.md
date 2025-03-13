@@ -14,13 +14,13 @@ While infected, bookshelves undergo the following processes:
 
 **Other Mechanics**
 
-Apart from vanilla bookshelves, bibliophages can also feed on **archiver's bookshelves** and **enchanted bookshelves**. Archiver's bookshelves take twice as long to decay as ordinary bookshelves. Enchanted bookshelves take twice as long to decay as well, and produce orbs that are twice the value. 
+- Apart from vanilla bookshelves, bibliophages can also feed on **archiver's bookshelves** and **enchanted bookshelves**. Archiver's bookshelves take twice as long to decay as ordinary bookshelves. Enchanted bookshelves take twice as long to decay as well, and produce orbs that are twice the value. 
 
-While vanilla bookshelves give enchantment tables 1.0 power, Archiver's bookshelves give them 1.5 power, while Enchanted bookshelves give them 2 power.
+- While vanilla bookshelves give enchantment tables 1.0 power, Archiver's bookshelves give them 1.5 power, while Enchanted bookshelves give them 2 power.
 
-Infected bookshelves cannot be harvested, even with silk touch. If broken, the bookshelf will drop a random amount of XP proportional to its remaining durability. However, this amount will be far less than its lifetime production would otherwise yield. It will also drop 1 forgotten dust (this is guaranteed).
+- Infected bookshelves cannot be harvested, even with silk touch. If broken, the bookshelf will drop a random amount of XP proportional to its remaining durability. However, this amount will be far less than its lifetime production would otherwise yield. It will also drop 1 forgotten dust (this is guaranteed).
 
-Lastly, infected bookshelves can have their redstone sensitivity toggled by shift-right-clicking with a Staff of Attunement. Disabled bookshelves will not produce XP, infect adjacent bookshelves, or decay. The status of a bookshelf and its remaining lifetime can be queried by right-clicking with the staff.
+- Lastly, infected bookshelves can have their redstone sensitivity toggled by shift-right-clicking with a Staff of Attunement. Disabled bookshelves will not produce XP, infect adjacent bookshelves, or decay. The status of a bookshelf and its remaining lifetime can be queried by right-clicking with the staff.
 
 ![bookshelves](https://github.com/user-attachments/assets/cfb50b2a-3078-42a8-88ac-ff38562024bf)
 
