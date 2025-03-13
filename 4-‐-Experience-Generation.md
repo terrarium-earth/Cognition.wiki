@@ -36,11 +36,19 @@ Lastly, infected bookshelves can have their redstone sensitivity toggled by shif
 
 ## Agar Blocks
 
-Agar blocks serve as a permanent source of Bibliophages, removing the need to craft them continuously if your bookshelf supply is inconsistent. Apart from that, when placed next to Infected Bookshelves, Agar blocks may also exert special effects on the bookshelves directly adjacent to them. 
+Agar blocks serve as a permanent source of Bibliophages, removing the need to craft them continuously if your bookshelf supply is inconsistent. Apart from that, when placed next to Infected Bookshelves, Agar blocks may also exert special effects on the bookshelves surrounding them.
 
-⚠️ These changes will be live from v2.3.1 onwards.
+- **Fluorescent Agar** serves as the starting point to craft all other types of Agar blocks. However, it does not have any function on its own.
 - **Nutrient Agar** — Every second, has a 0.5% chance to infect one adjacent bookshelf. 
-- **Insightful Agar** — Reduces the spawn delay of adjacent bookshelves by 30%. Every second, has a 1% chance to infect one adjacent bookshelf. 
-- **Extravagant Agar** — Increases the orb value of adjacent bookshelves by 30%. Every second, has a 2% chance to infect one adjacent bookshelf. 
+- **Insightful Agar** — Reduces the spawn delay of surrounding bookshelves. Every second, has a 1% chance to infect one adjacent bookshelf. 
+- **Extravagant Agar** — Increases the orb value of surrounding bookshelves. Every second, has a 2% chance to infect one adjacent bookshelf. 
 
-As of v2.3.1, the boosts to spawn interval and orb value applied by Insightful and Extravagant Agar may stack multiplicatively for a maximum of (1.3)^6 = 4.83x, in the extreme case where a single bookshelf is surrounded on 6 faces by Agar blocks. 
+A more detailed summary of properties is as follows:
+
+| Block | Boost to Faces | Boost to Edges | Boost to Vertices | Infectivity |
+| ----- | -------------- | -------------- | ----------------- | ----------- |
+| Nutrient Agar | None | None | None | 0.005 |
+| Insightful Agar | x1.35 | x1.20 | x1.10 | 0.01 |
+| Insightful Agar | x1.35 | x1.20 | x1.10 | 0.02 |
+
+As of v2.3.2, the boosts applied by Insightful and Extravagant Agar may stack multiplicatively. 
