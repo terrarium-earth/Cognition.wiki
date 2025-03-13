@@ -42,7 +42,7 @@ These tools are exactly the same in function as their vanilla equivalent, except
 
 ## Bibliophages
 
-See [Experience Generation](https://github.com/terrarium-earth/Cognition/wiki/3-%E2%80%90-Experience-Generation#bibliophages). 
+See [Experience Generation](https://github.com/terrarium-earth/Cognition/wiki/4-%E2%80%90-Experience-Generation#bibliophages). 
 
 ## Forgotten Dust
 
