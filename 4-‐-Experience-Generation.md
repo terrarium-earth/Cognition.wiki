@@ -38,6 +38,8 @@ While infected, bookshelves undergo the following processes:
 
 Agar blocks serve as a permanent source of Bibliophages, removing the need to craft them continuously if your bookshelf supply is inconsistent. Apart from that, when placed next to Infected Bookshelves, Agar blocks may also exert special effects on the bookshelves surrounding them.
 
+![2025-03-13_11 37 05](https://github.com/user-attachments/assets/16b463ac-929d-4016-b4f7-346a77da80be)
+
 - **Fluorescent Agar** serves as the starting point to craft all other types of Agar blocks. However, it does not have any function on its own. Fluorescent Agar transforms into Nutrient Agar upon being infected repeatedly at least 4 times, either via Bibliophage items or by placing it next to infectious blocks. The infection progress can be checked by right-clicking with a Staff of Attunement.
 - **Nutrient Agar** — Every second, has a 0.5% chance to infect one adjacent bookshelf. 
 - **Insightful Agar** — Reduces the spawn delay of surrounding bookshelves. Every second, has a 1% chance to infect one adjacent bookshelf. 
@@ -50,5 +52,9 @@ A more detailed summary of properties is as follows:
 | Nutrient Agar | None | None | None | 0.005 |
 | Insightful Agar | x1.35 | x1.20 | x1.10 | 0.01 |
 | Insightful Agar | x1.35 | x1.20 | x1.10 | 0.02 |
+
+![2025-03-13_11 38 20](https://github.com/user-attachments/assets/b9291f7e-46b9-40a1-8e8d-f40e9a90824b)
+![image](https://github.com/user-attachments/assets/c0786866-5fb9-4cef-a898-566ba684dd42)
+
 
 As of v2.3.2, the boosts applied by Insightful and Extravagant Agar may stack multiplicatively. 
