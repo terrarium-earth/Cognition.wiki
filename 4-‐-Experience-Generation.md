@@ -46,11 +46,11 @@ From left to right:
 - **Insightful Agar** — Reduces the spawn delay of surrounding bookshelves. Every second, has a 1% chance to infect one adjacent block.
 - **Extravagant Agar** — Increases the orb value of surrounding bookshelves. Every second, has a 2% chance to infect adjacent block. 
 
-Boosts are most powerful when surrounding bookshelves are adjacent to (sharing a face with) the Agar block. A weaker boost is also applied to bookshelves sharing an edge and sharing a vertex. As of v2.3.2, the boosts applied by Insightful and Extravagant Agar stack multiplicatively if you have multiple Agar blocks affecting the same bookshelf.
+Boosts are most powerful when surrounding bookshelves are adjacent to (directly touching) the Agar block. A weaker boost is also applied to bookshelves sharing an edge and sharing a vertex. As of v2.3.2, the boosts applied by Insightful and Extravagant Agar stack multiplicatively if you have multiple Agar blocks affecting the same bookshelf.
 
 **Summary of Properties**
 
-| Block | Boost to Faces | Boost to Edges | Boost to Vertices | Infectivity |
+| Block | Boost to Adjacents | Boost to Edges | Boost to Vertices | Infectivity |
 | ----- | -------------- | -------------- | ----------------- | ----------- |
 | Nutrient Agar | None | None | None | 0.005 |
 | Insightful Agar | x1.35 | x1.20 | x1.10 | 0.01 |
