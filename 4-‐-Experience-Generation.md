@@ -30,9 +30,9 @@ While infected, bookshelves undergo the following processes:
 
 | Block | Orb Value | Spawns | Total XP generated | Avg Spawn Delay | Avg XP per second | Avg Lifespan |
 | ----- | --------- | --------------- | -------- | ------ | ------------ | ------------------ |
-| Infected Bookshelf | 6 | 100 | 600 (20Lv) | 200 ticks (10s) | 0.6 | 1000s (17min) |
-| Infected Archiver's Bookshelf | 6 | 200 | 1200 (28Lv) | 200 ticks (10s) | 0.6 | 2000s (33min) |
-| Infected Enchanted Bookshelf | 12 | 200 | 2400 (37Lv) | 200 ticks (10s) | 1.2 | 2000s (33min) |
+| Infected Bookshelf | 12 | 50 | 600 (20Lv) | 400 ticks (20s) | 0.6 | 1000s (17min) |
+| Infected Archiver's Bookshelf | 12 | 100 | 1200 (28Lv) | 400 ticks (20s) | 0.6 | 2000s (33min) |
+| Infected Enchanted Bookshelf | 24 | 100 | 2400 (37Lv) | 400 ticks (20s) | 1.2 | 2000s (33min) |
 
 ## Agar Blocks
 
