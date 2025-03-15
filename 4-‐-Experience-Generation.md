@@ -50,7 +50,7 @@ Boosts are most powerful when surrounding bookshelves are adjacent to (sharing a
 
 **Summary of Properties**
 
-| Block | Boost to Faces (Adjacents) | Boost to Edges | Boost to Vertices | Infectivity |
+| Block | Boost to Faces | Boost to Edges | Boost to Vertices | Infectivity |
 | ----- | -------------- | -------------- | ----------------- | ----------- |
 | Nutrient Agar | None | None | None | 0.005 |
 | Insightful Agar | x1.35 | x1.20 | x1.10 | 0.01 |
