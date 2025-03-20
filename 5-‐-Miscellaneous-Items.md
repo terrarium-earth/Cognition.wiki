@@ -38,4 +38,6 @@ Flasks of Power allow you to place and erase blocks of liquid for an XP cost. Th
 
 Flasks may also be used to fill and empty cauldrons, waterlog and drain valid blocks, as well as add to or remove from fluid containers that extend the default Forge fluid capability.
 
+![flasks of power](https://github.com/user-attachments/assets/d3b2bc32-fe2b-4e10-beec-663fb8b17807)
+
 
