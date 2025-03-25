@@ -53,7 +53,7 @@ Boosts are most powerful when surrounding bookshelves are adjacent to (directly 
 **Summary of Properties**
 
 | Block | Type of Boost | Boost to Adjacents | Boost to Edges | Boost to Vertices | Infectivity |
-| ----- | -------------- | -------------- | ----------------- | ----------- |
+| ----- | ------------- | ------------------ | -------------- | ----------------- | ----------- |
 | Nutrient Agar | None | None | None | None | 0.005 |
 | Insightful Agar | Decreased Spawn Delay | x1.35 | x1.20 | x1.10 | 0.01 |
 | Extravagant Agar | Increased Orb Value | x1.35 | x1.20 | x1.10 | 0.02 |
