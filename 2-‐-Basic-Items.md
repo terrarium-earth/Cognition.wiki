@@ -36,6 +36,8 @@ These are crafted by smithing iron tools with Cognitive Alloy with an Astute Ass
 
 Cognitive Armor is tougher than iron, and each piece gives the player +0.5 extra entity and block reach. They are crafted the same way as the Cognitive Toolset.
 
+![armorset](https://github.com/user-attachments/assets/80502ad4-2ede-44ee-9658-7b1ac4efb94c)
+
 ## Cognitive Rod & Cognitive Shears
 
 These tools are exactly the same in function as their vanilla equivalent, except with extra reach similar to the rest of the Cognitive set. They also come with far greater durability than their vanilla counterparts. 
