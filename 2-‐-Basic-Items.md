@@ -6,7 +6,7 @@ The **Staff of Attunement** is a handheld multitool used for manipulating blocks
 
 **Binding**
 
-The Staff of Attunement is used to bind Cognitium-consuming blocks to a nearby Obelisk. As Cognitium-consuming blocks don't have an internal fluid container of their own, this is required for their operation as you cannot deliver Cognitium to them with pipes. 
+The Staff of Attunement is used to bind Cognitium-consuming blocks to a nearby [Experience Obelisk](https://github.com/terrarium-earth/Cognition/wiki/1-%E2%80%90-Basic-Blocks#experience-obelisk). As Cognitium-consuming blocks don't have an internal fluid container of their own, this is required for their operation as you cannot deliver Cognitium to them with pipes. 
 
 Shift-right-click an Obelisk with the Staff of Attunement in order to save its location to the staff. Afterwards, shift-right-click the target block to bind it to the saved obelisk. This binding can be removed by shift-right clicking the block again. The saved obelisk can be cleared from the staff by right-clicking in air.
 
