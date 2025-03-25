@@ -22,7 +22,7 @@ The Bottle o' Nightmare contains a powerful deliriant. Upon drinking it, your ti
 
 ## Fluorescent Jelly
 
-Fluorescent Jelly is a delicious jelly made by infusing fruits with Cognitium. It restores 2 hunger points (1 hunger bar) when eaten, and can be eaten instantly, making it useful as a food source during time-sensitive situations. The nutrition value and saturation may be edited in the config file.
+Fluorescent Jelly is a delicious jelly made by infusing fruits with Cognitium. It restores 2 hunger points (1 hunger bar) when eaten, and can be eaten instantly, making it useful as a food source during time-sensitive situations. It is also used in the crafting of [Fluorescent Agar](https://github.com/terrarium-earth/Cognition/wiki/4-%E2%80%90-Experience-Generation#agar-blocks). The nutrition value and saturation may be edited in the config file.
 
 ![fluorescent jelly](https://github.com/user-attachments/assets/7e1fc379-f506-4104-a1f4-f48993bb9b82)
 
