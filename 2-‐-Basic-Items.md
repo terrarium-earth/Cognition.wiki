@@ -42,6 +42,8 @@ Cognitive Armor is tougher than iron, and each piece gives the player +0.5 extra
 
 These tools are exactly the same in function as their vanilla equivalent, except with extra reach similar to the rest of the Cognitive set. They also come with far greater durability than their vanilla counterparts. 
 
+![rodnshears](https://github.com/user-attachments/assets/a68fa4b9-6b04-4942-b69a-5b210323cdf3)
+
 ## Bibliophages
 
 See [Experience Generation](https://github.com/terrarium-earth/Cognition/wiki/4-%E2%80%90-Experience-Generation#bibliophages). 
