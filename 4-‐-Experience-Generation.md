@@ -1,10 +1,12 @@
-## Bibliophages and Bookshelves
+## Bibliophages
 
 **Bibliophages** are tiny mechanical creatures that digest books, releasing the stored knowledge as XP in the process. Using a bibliophage on a bookshelf will turn it into an infected bookshelf. Infected bookshelves slowly release XP orbs as the bibliophages degrade them, eventually turning into blocks of **Forgotten Dust**. 
 
 ![bibliophage](https://i.imgur.com/FsNLwee.png)
 
-While infected, bookshelves undergo the following processes:
+## Infected Bookshelves
+
+**Infected Bookshelves** are bookshelves that are currently undergoing digestion by Bibliophages. They can be identified by their characteristic green pulsing. While infected, bookshelves undergo the following processes:
 
 1. XP production – works similarly to mob spawner mechanics. Bookshelves have a minimum and maximum spawn delay. Upon being placed, the bookshelf generates a random number between the two bounds and waits for that number of ticks, before producing an XP orb. The delay then resets and the process repeats
 
