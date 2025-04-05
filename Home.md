@@ -14,13 +14,22 @@
 
 ## FAQ
 
+
+
 **Q:** Any plans for a Fabric port?
 
 **A:** Given the recent release of a stable version of NeoForge for 1.21, I have decided that this project will be released on **NeoForge only** from 1.21 onwards. Unfortunately, this means that this mod will not be ported to Fabric for any future or prior Minecraft versions.
 
 **Q:** When will update 2.x.x be released for version 1.x.x?
 
-**A:** The 1.21.1 neoforge port is still planned. I will not be able to update, maintain or backport this mod to older minecraft versions. Existing releases (such as 1.18.2) will remain available to download, but they will not be updated past their current mod version. 
+**A:**
+
+🟣 **NeoForge 1.21.1* — **v2.3.4** port is in progress
+🟢 **Forge 1.20.1** — latest **v.2.3.5**.
+🟢 **Forge 1.19.2** — latest **v.2.3.4**.
+🔴 **Forge 1.18.2** — latest **v2.0.4**. Cognition will not be updated or maintained for this Minecraft version any longer. 
+
+I will not be able to update, maintain or backport this mod to older minecraft versions. Unmaintained releases (such as 1.18.2) will remain available to download, but they will not be updated past their current mod version. 
 
 ## A Word on XP Costs in this Mod
 
