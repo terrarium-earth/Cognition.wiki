@@ -14,13 +14,11 @@
 
 ## FAQ
 
-
-
 **Q:** Any plans for a Fabric port?
 
 **A:** Given the recent release of a stable version of NeoForge for 1.21, I have decided that this project will be released on **NeoForge only** from 1.21 onwards. Unfortunately, this means that this mod will not be ported to Fabric for any future or prior Minecraft versions.
 
-**Q:** When will update 2.x.x be released for version 1.x.x?
+**Q:** What Minecraft versions are supported? When will update 2.x.x be released for version 1.x.x?
 
 **A:**
 
