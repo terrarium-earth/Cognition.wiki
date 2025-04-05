@@ -20,9 +20,8 @@
 
 **Q:** What Minecraft versions are supported? When will update 2.x.x be released for version 1.x.x?
 
-**A:**
+**A:** As of 5 Apr 2024,
 
-(as of 5 Apr 2024)
 - 🟣 **NeoForge 1.21.1** — **v2.3.4** port is in progress
 - 🟢 **Forge 1.20.1** — latest **v.2.3.5**.
 - 🟢 **Forge 1.19.2** — latest **v.2.3.4**.
