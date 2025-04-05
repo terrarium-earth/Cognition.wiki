@@ -22,7 +22,7 @@
 
 **A:** As of 5 Apr 2024,
 
-- 🟣 **NeoForge 1.21.1** — **v2.3.4** port is in progress
+- 🟣 **NeoForge 1.21.1** — **v2.3.5** port is in progress
 - 🟢 **Forge 1.20.1** — latest **v.2.3.5**.
 - 🟢 **Forge 1.19.2** — latest **v.2.3.4**.
 - 🔴 **Forge 1.18.2** — latest **v2.0.4**. Cognition will not be updated or maintained for this Minecraft version any longer. 
