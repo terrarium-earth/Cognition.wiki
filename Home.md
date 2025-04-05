@@ -24,10 +24,10 @@
 
 **A:**
 
-🟣 **NeoForge 1.21.1* — **v2.3.4** port is in progress
-🟢 **Forge 1.20.1** — latest **v.2.3.5**.
-🟢 **Forge 1.19.2** — latest **v.2.3.4**.
-🔴 **Forge 1.18.2** — latest **v2.0.4**. Cognition will not be updated or maintained for this Minecraft version any longer. 
+- 🟣 **NeoForge 1.21.1* — **v2.3.4** port is in progress
+- 🟢 **Forge 1.20.1** — latest **v.2.3.5**.
+- 🟢 **Forge 1.19.2** — latest **v.2.3.4**.
+- 🔴 **Forge 1.18.2** — latest **v2.0.4**. Cognition will not be updated or maintained for this Minecraft version any longer. 
 
 I will not be able to update, maintain or backport this mod to older minecraft versions. Unmaintained releases (such as 1.18.2) will remain available to download, but they will not be updated past their current mod version. 
 
