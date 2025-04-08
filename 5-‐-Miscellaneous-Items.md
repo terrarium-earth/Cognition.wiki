@@ -1,6 +1,6 @@
 ## Enlightened Amulet
 
-The **Enlightened Amulet** is an item that, when active, vacuums up all XP orbs in a set radius and combines them into a single orb at the player's position. This makes collecting large amounts of orbs far faster, and allows you to collect orbs through solid blocks. As of v2.3.6, the amulet will ignore orbs spawned by Fountains. This can be toggled in the config file. 
+The **Enlightened Amulet** is an item that, when active, vacuums up all XP orbs in a set radius and combines them into a single orb at the player's position. This makes collecting large amounts of orbs far faster, and allows you to collect orbs through solid blocks. As of v2.3.6, the amulet will ignore orbs spawned by [Fountains](https://github.com/terrarium-earth/Cognition/wiki/1-%E2%80%90-Basic-Blocks#experience-fountain). This can be toggled in the config file. 
 
 The amulet is active anywhere in your inventory and can be activated and inactivated by shift-right-clicking while it is in your hand. The default range of the amulet is 8 blocks but this can be edited in the config file.
 
