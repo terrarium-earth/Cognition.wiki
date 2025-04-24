@@ -22,8 +22,8 @@
 
 **A:** As of 19 Apr 2024,
 
-- 🟢 **NeoForge 1.21.1** — **v2.3.6.1** is out in alpha!!
-- 🟢 **Forge 1.20.1** — latest **v.2.3.6.1**.
+- 🟢 **NeoForge 1.21.1** — **v2.3.6.2** is out in alpha!!
+- 🟢 **Forge 1.20.1** — latest **v.2.3.7**.
 - 🟠 **Forge 1.19.2** — latest **v.2.3.4**. Cognition will not be updated or maintained for this Minecraft version any longer. 
 - 🟠 **Forge 1.18.2** — latest **v2.0.4**. Cognition will not be updated or maintained for this Minecraft version any longer. 
 
