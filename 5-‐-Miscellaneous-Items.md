@@ -33,7 +33,7 @@ Flasks of Power allow you to place and erase blocks of liquid for an XP cost. Th
 | Item | Action | XP cost (Points) | XP cost (Levels) | Cooldown (Ticks) |
 | ----- | --------- | --------------- | -------- | ------ |
 | Flask of Poseidon | Places a block of water | 7 | 1 | 10 |
-| Flask of Hades | Places a block of lava | 55 | 5 | 100 |
+| Flask of Hades | Places a block of lava | 160 | 10 | 25 |
 | Flask of Chaos | Erases a block of liquid | 1 | <1 | 8 |
 
 Flasks may also be used to fill and empty cauldrons, waterlog and drain valid blocks, as well as add to or remove from fluid containers that extend the default Forge fluid capability.
