@@ -6,7 +6,7 @@
 
 📌 Cognition requires [geckolib 3](https://modrinth.com/mod/geckolib) for 1.18.2 and 1.19.2 versions, and [geckolib 4](https://modrinth.com/mod/geckolib) for 1.20.1 and 1.21.1. You may also want to install [Curios API](https://modrinth.com/mod/curios); this is an optional dependency that allows you to wear items from this mod in Curios slots. 
 
-📌 For versions 1.20.1 and below, the mod id remains "experienceobelisk". However, starting from v2.3.7-1.21.1 onwards, the mod id will be "cognition".
+📌 For 1.20.1 versions and below, the mod id remains "experienceobelisk". However, starting from v2.3.7-1.21.1 onwards, the mod id will be "cognition".
 
 📌 The **config file** is named "experienceobelisk-common.toml" or "cognition-common.toml" depending on your version, and can be found in the config folder of your modpack.
 
