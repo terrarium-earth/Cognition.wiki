@@ -20,7 +20,7 @@
 
 **Q:** What Minecraft versions are supported? Is update v2.x.x planned for version 1.x.x?
 
-**A:** As of 19 Apr 2024,
+**A:** As of currently,
 
 - 🟢 **NeoForge 1.21.1** — latest **v2.3.7** (beta)
 - 🟢 **Forge 1.20.1** — latest **v.2.3.7**.
