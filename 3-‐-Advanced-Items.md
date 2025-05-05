@@ -6,7 +6,7 @@ Mending Neurogel restores up to 320 durability or 25% of total durability (which
 
 ## Memory Tablet
 
-The Memory Tablet grants an Experience Obelisk the ability to recover your experience upon death. To use it, shift-rightclick an Obelisk with the tablet to link yourself to it. In the unfortunate circumstance that you take fatal damage, you will be able to recover your lost experience by approaching the linked Obelisk (the area of effect being a 4 x 4 x 2.5 region centered around it). 
+The Memory Tablet grants an Experience Obelisk the ability to recover your experience upon death. To use it, shift-rightclick an Obelisk with the tablet to link yourself to it. In the unfortunate circumstance that you take fatal damage, you will be able to recover your lost experience by approaching the linked Obelisk (the area of detection being a 4 x 4 x 2.5 region centered around the Obelisk). 
 
 A few things of note:
 - The maximum amount of experience an Obelisk can recover for you corresponds to however much remaining capacity it has. An empty Obelisk would have a maximum recovery of 1072 levels (or 5 million points), and a nearly-full Obelisk would have much less.
