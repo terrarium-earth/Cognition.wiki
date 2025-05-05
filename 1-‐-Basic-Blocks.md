@@ -81,7 +81,7 @@ When bound, the Metamorpher will display the number of XP levels in the bound ob
 
 The Metamorpher comes with the ability to have its redstone sensitivity toggled on or off. When set to Enabled, the Metamorpher will only initiate recipes when a redstone signal is present. When set to Disabled, it will ignore redstone signals. Redstone signals have no effect on recipes that the Metamorpher is already processing. 
 
-![metamorpher settings page](https://i.imgur.com/a6oW9Io.png)
+![metamorpher settings](https://github.com/user-attachments/assets/0c6cb335-eb24-4d69-b434-d1db39665fc0)
 
 Apart from ordinary recipes, the Metamorpher also allows you to change the item name formatting of any item. The item name color may be changed using a dye item and a nametag, while the item formatting may be changed using selected special items and a nametag (view recipes in JEI for more info). Do note that these recipes, unlike other Metamorpher recipes, are shaped. This is to say that the ingredients have to be in the correct slots.
 
