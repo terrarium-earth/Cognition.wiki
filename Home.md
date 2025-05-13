@@ -28,7 +28,7 @@
 - 🟠 **Forge 1.18.2** — latest **v2.0.4**. 
 - 🔴 **Forge 1.16.5** — NA
 
-*🟢: Actively being updated. 🟠: Cognition will not be updated or maintained for this Minecraft version any longer. 🔴: No release planned.*
+🟢: *Actively being updated.* 🟠: *Cognition will not be updated or maintained for this Minecraft version any longer.* 🔴: *No release planned.*
 
 I will not be able to update, maintain or backport this mod to older minecraft versions. Unmaintained releases (such as 1.18.2) will remain available to download, but they will not be updated past their current mod version. 
 
