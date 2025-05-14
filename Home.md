@@ -1,6 +1,6 @@
 # Welcome to the Cognition wiki!
 
-**Cognition** is a magic / tech mod available for Minecraft 1.19.2 and 1.20.1. Prior to release v2.0.0, this mod used to be known as "Experience Obelisk", and added a single block of the same name to the Minecraft. This mod has since been reworked to add more blocks and items apart from the Obelisk, and the end goal is a full-fledged mod focusing on the storage, transport, and manipulation of player XP for all sorts of exciting stuff. 
+**Cognition** is a magic / tech mod available for Minecraft 1.18.2+. Prior to release v2.0.0, this mod used to be known as "Experience Obelisk", and added a single block of the same name to the Minecraft. This mod has since been reworked to add more blocks and items apart from the Obelisk, and the end goal is a full-fledged mod focusing on the storage, transport, and manipulation of player XP for all sorts of exciting stuff. 
 
 ## Important Notes 
 
