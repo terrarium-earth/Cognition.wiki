@@ -11,7 +11,7 @@ The Memory Tablet grants an Experience Obelisk the ability to recover your exper
 A few things of note:
 - The maximum amount of experience an Obelisk can recover for you corresponds to however much remaining capacity it has. An empty Obelisk would have a maximum recovery of 1072 levels (or 5 million points), and a nearly-full Obelisk would have much less.
 - Linking is a one-and-done thing. The Memory Tablet does not have to be in your inventory for the effect to apply. 
-- You may link yourself to as multiple Obelisks.
+- You may link yourself to multiple Obelisks.
 - Each Obelisk accepts a maximum of 10 unique players.
 
 ## Fortuitous Amulet
