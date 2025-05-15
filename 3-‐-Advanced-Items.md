@@ -14,6 +14,8 @@ A few things of note:
 - You may link yourself to multiple Obelisks.
 - Each Obelisk accepts a maximum of 10 unique players.
 
+![memory tablet](https://github.com/user-attachments/assets/62a9ad1c-0bd6-4d64-ada2-4b6146fedc0c)
+
 ## Fortuitous Amulet
 
 When active, the Fortuitous Amulet applies Luck II to the player possessing it. Similarly to the [Enlightened Amulet](https://github.com/terrarium-earth/Cognition/wiki/5-%E2%80%90-Miscellaneous-Items#enlightened-amulet), the amulet may be anywhere in the inventory for effects to be applied. This activity may be toggled on and off by shift-rightclicking with the amulet in hand. 
