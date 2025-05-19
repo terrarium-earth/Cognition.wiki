@@ -18,7 +18,7 @@ A few things of note:
 
 When active, the Fortuitous Amulet applies Luck II to the player possessing it. Similarly to the [Enlightened Amulet](https://github.com/terrarium-earth/Cognition/wiki/2-%E2%80%90-Basic-Items#enlightened-amulet), the amulet may be anywhere in the inventory for effects to be applied. This activity may be toggled on and off by shift-rightclicking with the amulet in hand. 
 
-Apart from that, the Fortuitous Amulet gives a small boost to the amount of experience dropped by mobs. It inherits the orb collecting properties of the Enlightened Amulet as well. 
+Apart from that, the Fortuitous Amulet gives a small boost to the amount of experience dropped by mobs. It inherits the orb collecting properties of the Enlightened Amulet as well. Note that config changes made to the Enlightened Amulet will also apply to the Fortuitous Amulet.
 
 ![fortuitous amulet](https://github.com/user-attachments/assets/8949b3c5-3f95-4f97-8aba-3f708ea45918)
 
