@@ -22,7 +22,7 @@
 
 **A:** As of currently,
 
-- 🟢 **NeoForge 1.21.1** — latest **v2.4.1-beta**
+- 🟢 **NeoForge 1.21.1** — latest **v2.4.4-beta**
 - 🟢 **Forge 1.20.1** — latest **v.2.3.7**.
 - 🟠 **Forge 1.19.2** — latest **v.2.3.4**. 
 - 🟠 **Forge 1.18.2** — latest **v2.0.4**. 
