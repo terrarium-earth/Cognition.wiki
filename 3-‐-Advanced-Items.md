@@ -6,11 +6,13 @@ Mending Neurogel restores up to 320 durability or 25% of total durability (which
 
 ## Memory Tablet
 
-The Memory Tablet grants an Experience Obelisk the ability to recover your experience upon death. To use it, shift-rightclick an Obelisk with the tablet to link yourself to it. In the unfortunate circumstance that you take fatal damage, you will be able to recover your lost experience by approaching the linked Obelisk. The area of detection for linked players is the same as the absorption radius of the Obelisk. 
+The Memory Tablet allows you to access an Obelisk remotely from up to 48 blocks away. To use it, shift-rightclick an Obelisk with the tablet to link yourself to it. Using the Memory Tablet will then open up the linked Obelisk's GUI. The Memory Tablet also grants the linked Obelisk the ability to recover your experience upon death. In the unfortunate circumstance that you take fatal damage, you will be able to recover your lost experience by approaching the linked Obelisk. The area of detection for linked players is the same as the absorption radius of the Obelisk. 
 
 A few things of note:
+- There is a one-to-one correspondence between players and Obelisks. Players can only link themselves to one Obelisk at a time, and each Obelisk can only accept one linked player.
+- If an Obelisk with a linked player is moved, the linkage will be saved
 - The maximum amount of experience an Obelisk can recover for you corresponds to however much remaining capacity it has. An empty Obelisk would have a maximum recovery of 1072 levels (or 5 million points), and a nearly-full Obelisk would have much less.
-- Linking is a one-and-done thing. The Memory Tablet does not have to be in your inventory for the effect to apply. 
+- Once linked, the Memory Tablet does not have to be in your inventory for experience recovery to occur.  
 
 ![memory tablet](https://github.com/user-attachments/assets/62a9ad1c-0bd6-4d64-ada2-4b6146fedc0c)
 
