@@ -81,7 +81,7 @@ When bound, the Metamorpher will display the number of XP levels in the bound ob
 
 The input slots may be locked or unlocked in the settings menu. Upon being locked, the Metamorpher will memorize the items currently in the input slots, and subsequently only accept inputs that match the remembered items. 
 
-The Metamorpher also comes with the ability to have its redstone sensitivity toggled on or off. When set to Enabled, the Metamorpher will only initiate recipes when a redstone signal is present. When set to Disabled, it will ignore redstone signals. Redstone signals have no effect on recipes that the Metamorpher is already processing. 
+The Metamorpher also comes with the ability to have its redstone sensitivity toggled on or off. When set to Enabled, the Metamorpher will only initiate recipes when a redstone signal is present. When set to Ignored, it will ignore redstone signals. Redstone signals have no effect on recipes that the Metamorpher is already processing. 
 
 ![metamorpher settings](https://github.com/user-attachments/assets/0c6cb335-eb24-4d69-b434-d1db39665fc0)
 
