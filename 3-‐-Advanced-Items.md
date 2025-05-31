@@ -6,7 +6,7 @@ Mending Neurogel restores up to 320 durability or 25% of total durability (which
 
 ## Memory Tablet
 
-The Memory Tablet allows you to access an Obelisk remotely from up to 48 blocks away. To use it, shift-rightclick an Obelisk with the tablet to link yourself to it. Using the Memory Tablet will then open up the linked Obelisk's GUI. The Memory Tablet also grants the linked Obelisk the ability to recover your experience upon death. In the unfortunate circumstance that you take fatal damage, you will be able to recover your lost experience by approaching the linked Obelisk. The area of detection for linked players is the same as the absorption radius of the Obelisk. 
+The Memory Tablet allows you to access an Obelisk remotely from up to 48 blocks away. To use it, shift-rightclick an Obelisk with the tablet to link yourself to it. Using the tablet will then open up the linked Obelisk's GUI. The Memory Tablet also grants the linked Obelisk the ability to recover your experience upon death. In the unfortunate circumstance that you take fatal damage, you will be able to recover your lost experience by approaching the linked Obelisk. The area of detection for linked players is the same as the absorption radius of the Obelisk. 
 
 A few things of note:
 - There is a one-to-one correspondence between players and Obelisks. Players can only link themselves to one Obelisk at a time, and each Obelisk can only accept one linked player.
