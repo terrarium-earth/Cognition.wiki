@@ -10,7 +10,7 @@ The Memory Tablet allows you to access an Obelisk remotely from up to 48 blocks 
 
 A few things of note:
 - There is a one-to-one correspondence between players and Obelisks. Players can only link themselves to one Obelisk at a time, and each Obelisk can only accept one linked player.
-- If an Obelisk with a linked player is moved, the linkage will be saved
+- If an Obelisk with a linked player is moved, the linkage will be saved.
 - The maximum amount of experience an Obelisk can recover for you corresponds to however much remaining capacity it has. An empty Obelisk would have a maximum recovery of 1072 levels (or 5 million points), and a nearly-full Obelisk would have much less.
 - Once linked, the Memory Tablet does not have to be in your inventory for experience recovery to occur.  
 
