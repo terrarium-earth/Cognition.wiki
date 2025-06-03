@@ -2,6 +2,8 @@
 
 **Cognition** is a magic / tech mod available for Minecraft 1.18.2+. Prior to release v2.0.0, this mod used to be known as "Experience Obelisk", and added a single block of the same name to the Minecraft. This mod has since been reworked to add more blocks and items apart from the Obelisk, and the end goal is a full-fledged mod focusing on the storage, transport, and manipulation of player XP for all sorts of exciting stuff. 
 
+This mod is under active development and new content is constantly being added!
+
 ## Important Notes 
 
 📌 Cognition requires [geckolib 3](https://modrinth.com/mod/geckolib) for 1.18.2 and 1.19.2 versions, and [geckolib 4](https://modrinth.com/mod/geckolib) for 1.20.1 and 1.21.1. You may also want to install [Curios API](https://modrinth.com/mod/curios); this is an optional dependency that allows you to wear items from this mod in Curios slots. 
