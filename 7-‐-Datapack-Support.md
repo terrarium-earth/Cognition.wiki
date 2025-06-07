@@ -4,7 +4,8 @@ As of v2.4.5, filling, emptying and infecting recipes are data-driven alongside 
 
 A standard Metamorpher recipe looks like this:
 
-```{
+```
+{
   "type": "cognition:molecular_metamorphosis",
   "ingredient1": {
     "item": "cognition:astute_assembly"
@@ -25,13 +26,15 @@ A standard Metamorpher recipe looks like this:
   "cost": 315,
   "processTime": 100,
   "id": "cognition:primordial_assembly"
-}```
+}
+```
 
 Each of the `ingredient` fields accept either a singular item or an item tag representing a set of valid items. For instance, this recipe would accept any vanilla or modded item tagged with `minecraft:saplings`. Each of the `count` fields represent the number of each ingredient required in the input slots for the recipe to be initiated. Lastly, the `cost` field describes the cost of the recipe in experience points, while the `processTime` field describes the number of ticks it takes for the Metamorpher to process it.  
 
 Should your recipe only require one or two out of the three total input slots, one or more of the ingredients may be left blank by passing in an empty array `[]` as follows:
 
-```{
+```
+{
   "type": "cognition:molecular_metamorphosis",
   "ingredient1": {
     "item": "minecraft:copper_ingot"
@@ -50,7 +53,8 @@ Should your recipe only require one or two out of the three total input slots, o
   "cost": 16,
   "processTime": 20,
   "id": "cognition:cognitive_alloy_metamorphosis"
-}```
+}
+```
 
 ### Note for Datapack Makers
 
