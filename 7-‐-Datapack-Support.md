@@ -101,7 +101,7 @@ Typical filling recipes look like this:
 The `ingredient` field, once again, accepts either a singular item or tag, while the `result` field accepts an item stack. The amount of Cognitium in mB that is consumed from the Obelisk is set in the `cost_mB` field. 
 
 Emptying recipes are much the same, with the `gain_mB` field describing how much Cognitium is added to the Obelisk when the experience item is emptied.
-The sole important difference is the `hasResultStack` field. When set to false, this will tell the Fountain to consume the experience item without leaving behind a result item. A valid item has to be present in the `result` field regardless, or the recipe will fail to parse. 
+The sole important difference is the `hasResultStack` field. When set to false, this will tell the Fountain to consume the experience item without leaving behind a result item. A valid item stack has to be present in the `result` field regardless, or the recipe will fail to parse. 
 
 ```
 {
