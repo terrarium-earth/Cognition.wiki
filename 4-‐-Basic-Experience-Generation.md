@@ -62,6 +62,3 @@ Boosts are most powerful when surrounding bookshelves are adjacent to (directly 
 
 _Left to right: Example of four adjacent bookshelves, example of four bookshelves sharing an edge, example of four bookshelves sharing a vertex_
 
-### Note for Datapack Makers
-
-As of v2.4.5, infecting recipes are data-driven, and custom recipes may be added via datapacks. However, do note that the `infectionCount` field exists only for convenience purposes and *does not do anything in-game*. The property of being infected more than once for conversion is intrinsic to the Fluorescent Agar block entity, and counts greater than 1 will be ignored for any other block.
