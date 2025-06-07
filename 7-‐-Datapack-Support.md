@@ -51,3 +51,7 @@ Should your recipe only require one or two out of the three total input slots, o
   "processTime": 20,
   "id": "cognition:cognitive_alloy_metamorphosis"
 }```
+
+### Note for Datapack Makers
+
+As of v2.4.5, infecting recipes are data-driven, and custom recipes may be added via datapacks. However, do note that the `infectionCount` field exists only for convenience purposes and *does not do anything in-game*. The property of being infected more than once for conversion is intrinsic to the Fluorescent Agar block entity, and counts greater than 1 will be ignored for any other block.
