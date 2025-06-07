@@ -81,7 +81,7 @@ The `input` field accepts either a singular item or item tag, while the `result`
 
 Two things of note: 
 - The `infectionCount` field exists only for convenience purposes when displaying recipes in JEI and **does not do anything in-game**. The property of being infected more than once for conversion is intrinsic to Fluorescent Agar, and counts greater than 1 will be ignored for any other block. 
-- Even though this recipe deals with blocks, the lack of block tag support for ingredient fields means that only item tags can be used. You will have to make your own item tags if they don't already exist.
+- Even though this recipe deals with blocks, ingredient fields don't support block tags, meaning that only item tags can be used. You will have to make your own item tags if they don't already exist.
 
 ## Filling and Emptying
 
