@@ -31,7 +31,7 @@ A standard Metamorpher recipe looks like this:
 
 Each of the `ingredient` fields accept either a singular item or an item tag representing a set of valid items. For instance, this recipe would accept any vanilla or modded item tagged with `minecraft:saplings`. Each of the `count` fields represent the number of each ingredient required in each input slots for the recipe to be initiated. The result of the recipe goes in the `result` field, where additional data may be added to the result item using [data components](https://minecraft.wiki/w/Data_component_format). Lastly, the `cost` field describes the cost of the recipe in experience points, while the `processTime` field describes the number of ticks it takes for the Metamorpher to process it.  
 
-Should your recipe only require one or two out of the three total input slots, one or more of the ingredients may be left blank by passing in an empty array `[]` as follows:
+Should your recipe require only one or two input slots, one or more of the ingredients may be left blank by passing in an empty array `[]` as follows:
 
 ```
 {
