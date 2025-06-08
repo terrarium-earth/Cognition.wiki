@@ -10,7 +10,7 @@ Additionally, the amulet can be worn in the necklace slot if Curios API is insta
 
 ### Known Issues
 
-Under certain circumstances, using the Enlightened or Fortuitous Amulet when [Clumps](https://www.curseforge.com/minecraft/mc-mods/clumps) is installed might lead to an erroneous increase in XP gain. A fix is actively being developed.
+Cognition has been tested extensively with [Clumps](https://www.curseforge.com/minecraft/mc-mods/clumps) without problems. However, under certain circumstances, using the Enlightened or Fortuitous Amulet when Clumps is installed alongside other mods in a modpack context might lead to an erroneous increase in XP gain. A fix is actively being developed.
 
 ## Bottle o' Daydream
 
