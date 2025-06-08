@@ -8,10 +8,6 @@ The amulet is active anywhere in your inventory and can be activated and inactiv
 
 Additionally, the amulet can be worn in the necklace slot if Curios API is installed.
 
-### Known Issues
-
-Cognition has been tested extensively with [Clumps](https://www.curseforge.com/minecraft/mc-mods/clumps) without problems. However, under currently unknown circumstances, using the Enlightened or Fortuitous Amulet when Clumps is installed alongside other mods might lead to an erroneous increase in XP gain. A fix is actively being developed.
-
 ## Bottle o' Daydream
 
 The Bottle o' Daydream contains a powerful relaxant. Upon drinking it, your time since last rest is reset to zero, preventing phantoms from spawning. Night vision is also applied for a few seconds.
