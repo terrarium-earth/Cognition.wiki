@@ -1,6 +1,6 @@
 As of v2.4.5, filling, emptying and infecting recipes are data-driven alongside Metamorpher recipes, and custom recipes may be added via datapacks. This page provides a guide on recipe formatting for datapack makers.
 
-⚠️ Recipe formatting is slightly different between 1.21.1 and 1.20.1 versions. In 1.20.1, the `id` field in `result` (where the item id of the result itemstack is passed in) is called `item` instead.
+⚠️ Recipe formatting is slightly different between Minecraft 1.21.1 and 1.20.1. In 1.20.1, the `id` field in `result` (where the item id of the result itemstack is passed in) is called `item` instead.
 
 ## Metamorphosis
 
