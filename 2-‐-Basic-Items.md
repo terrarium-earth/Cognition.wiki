@@ -60,6 +60,6 @@ See [Experience Generation](https://github.com/terrarium-earth/Cognition/wiki/4-
 
 ## Forgotten Dust
 
-Forgotten dust is a byproduct left behind after Bibliophages have finished consuming a bookshelf. It is used in the crafting of a variety of items. Otherwise, it may be used as fuel in a furnace.
+Forgotten dust is a byproduct left behind after Bibliophages have finished consuming a bookshelf. Alternatively, forgotten dust has a 50% chance of dropping from breaking any infected bookshelf. It is used in the crafting of a variety of items. Otherwise, it may be used as fuel in a furnace.
 
 ![forgotten dust](https://i.imgur.com/GkZCwh2.png)
