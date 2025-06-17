@@ -53,6 +53,10 @@ The Fountain is activated by a neighboring redstone signal. It is also activated
 
 The Fountain has the additional function of filling container items with XP. Provided the bound obelisk has enough Cognitium, right-clicking the fountain with an empty bottle will give you Bottles o' Enchanting. This also works for vanilla buckets, and any modded item with a fluid-container function such as tanks.
 
+**Emnptying Experience Items**
+
+Likewise, buckets and bottles containing Cognitium may be emptied into a fountain, as well as supported experience items from other mods.
+
 ## Precision Dispeller
 
 The **Precision Dispeller** is a specialized piece of machinery that allows you to selectively remove enchantments you don't want from an item, and remove curses for an XP cost of 30 base levels. It also returns slightly more XP than a vanilla grindstone. 
