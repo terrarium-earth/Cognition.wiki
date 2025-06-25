@@ -12,7 +12,7 @@ This mod is under active development and new content is constantly being added!
 
 📌 The **config file** is named "experienceobelisk-common.toml" or "cognition-common.toml" depending on your version, and can be found in the config folder of your modpack.
 
-📌 This wiki assumes you have a recipe viewer mod installed. Do note that the viewing of Metamorpher recipes is currently only supported by JEI.
+📌 This wiki assumes you have a recipe viewer mod such as JEI installed.
 
 ## FAQ
 
