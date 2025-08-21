@@ -34,6 +34,10 @@ This mod is under active development and new content is constantly being added!
 
 I will not be able to update, maintain or backport this mod to older minecraft versions. Unmaintained releases (such as 1.18.2) will remain available to download, but they will not be updated past their current mod version. 
 
+**Q:** Why is the mod still titled "Cognition (Experience Obelisk)" on CurseForge?
+
+**A:** There already exists a project with the name "Cognition", and I have been unable to contact the author of that project.
+
 ## A Word on XP Costs in this Mod
 
 As you know, the minecraft experience system is non-linear, and levels take more and more XP to fill up the higher you go. As such, to make things simple, the dispeller and all upcoming XP-consuming blocks will have costs measured in points (unless otherwise mentioned). 
