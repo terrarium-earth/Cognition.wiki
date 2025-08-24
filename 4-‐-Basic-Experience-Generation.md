@@ -20,7 +20,9 @@
 
 - While vanilla bookshelves give enchantment tables 1.0 power, Archiver's bookshelves give them 1.5 power, and Enchanted bookshelves give them 2 power.
 
-- Infected bookshelves cannot be harvested, even with silk touch. If broken, the bookshelf will drop a random amount of XP proportional to its remaining durability. However, this amount will be far less than its lifetime production would otherwise yield. It will also drop 1 forgotten dust (this is guaranteed).
+- Infected bookshelves cannot be harvested, even with silk touch. If broken, the bookshelf will drop a random amount of XP proportional to its remaining durability. Specifically, this value is obtained by generating a random value between 0 and (remaining durability * orb value * 0.377) XP. Of course, this amount will be far less than its lifetime production would otherwise yield.
+
+- Harvested bookshelves also have a 100% chance to drop 1 forgotten dust. This is affected by Fortune.  
 
 - Lastly, infected bookshelves can have their redstone sensitivity toggled by shift-right-clicking with a Staff of Attunement. Disabled bookshelves will not produce XP, infect adjacent bookshelves, or decay. The status of a bookshelf and its remaining lifetime can be queried by right-clicking with the [Staff of Attunement](https://github.com/terrarium-earth/Cognition/wiki/2-%E2%80%90-Basic-Items#staff-of-attunement).
 
