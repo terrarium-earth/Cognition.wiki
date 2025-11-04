@@ -147,5 +147,22 @@ A sample recipe that does not have a result item:
 
 # Loot Modifiers
 
-coming soon!
+## Add Single Item
+
+Cognition adds loot to desert temple, ruined portal, mineshaft and stronghold library chests using the add_single_item loot modifier, which as you may have guessed, adds a single item to the specified loot table. A typical loot modifier looks like this:
+
+```
+{
+  "type": "cognition:add_single_item",
+  "conditions": [ ],
+  "id": "cognition:forgotten_dust",
+  "appear_chance": 1.0,
+  "min_quantity": 8,
+  "max_quantity": 27,
+  "bias": -0.4,
+  "path": "stronghold_library"
+}
+```
+
+The `id` field designates what item to insert into the loot table. `appear_chance` specifies the chance that the items will be added to a given chest. It takes in a float value from 0.0 to 1.0, with a 1.0 chance meaning that items will always be added. The `min_quantity` field specifies the minimum amount of items to add, while the `max_quantity` field specifies the maximum amount of items.  `bias` is used in the weighted random function that decides how many items to ultimately add. It takes in a float value from -1 to 1 inclusive. A bias of 1 means that the function is twice as likely to add the maximum number of items than the minimum number of items. Conversely, a bias of -1 means that the function is half as likely to add the maximum number of items than the minimum number of items. In concise notation, a bias of 1 means P(max) = 2 * P(min), and a bias of -1 means that P(max) = 0.5 * P(min). If you're not sure what any of this means, set the bias to 0. This will use an unweighted random function which means that any quantity of items within the bounds you've set is equally likely to appear.
 
