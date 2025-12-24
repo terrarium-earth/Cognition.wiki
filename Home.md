@@ -24,8 +24,8 @@ This mod is under active development and new content is constantly being added!
 
 **A:** As of currently,
 
-- 🟢 **NeoForge 1.21.1** — latest **v2.4.9**
-- 🟢 **Forge 1.20.1** — latest **v2.4.9**
+- 🟢 **NeoForge 1.21.1** — latest **v2.4.10**
+- 🟢 **Forge 1.20.1** — latest **v2.4.10**
 - 🟠 **Forge 1.19.2** — latest **v2.3.4**. 
 - 🟠 **Forge 1.18.2** — latest **v2.0.4**. 
 - 🔴 **Forge 1.16.5** — NA
