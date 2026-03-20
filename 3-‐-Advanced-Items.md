@@ -2,7 +2,7 @@
 
 Mending Neurogel restores up to 320 durability or 25% of total durability (whichever is higher) to any damaged item. To apply, hover over the damaged item in your inventory while holding the neurogel and left-click.
 
-1 Mending Neurogel may also be crafted into 4 Blobs of Mending Neurogel. These restore a smaller amount of durability (80 durability or 6.25% of total durability) but otherwise work exactly the same way.
+1 Mending Neurogel may also be crafted into 4 Blobs of Mending Neurogel. These restore a quarter as much durability (80 durability or 6.25% of total durability) but otherwise work exactly the same way.
 
 ![mending neurogel)](https://github.com/user-attachments/assets/39d24a5a-c91e-4994-8d37-d3ba16f61c60)
 
