@@ -12,7 +12,7 @@
 
 2. Infection – Infected bookshelves can infect other bookshelves adjacent to (directly touching) them. Every second, a given infected bookshelf has a 2.0% chance to infect one adjacent bookshelf, if there are any present, converting it into another infected bookshelf.
 
-3. Decay – Each infected bookshelf has a set durability. Every time an infected bookshelf produces an XP orb, its decay value is incremented. When its decay value becomes equal to its durability, the bookshelf decays. Upon decaying, the bookshelf has a 50% chance to drop 1 Forgotten Dust.
+3. Decay – Each infected bookshelf has a set durability. Every time an infected bookshelf produces an XP orb, its decay value is incremented. When its decay value becomes equal to its durability, the bookshelf decays. Upon decaying, the bookshelf has a 30% chance to drop 1 Forgotten Dust.
 
 **Other Mechanics**
 
@@ -22,7 +22,7 @@
 
 - Infected bookshelves cannot be harvested, even with silk touch. If broken, the bookshelf will drop a random amount of XP proportional to its remaining durability. Specifically, this value is obtained by generating a random value between 0 and (remaining durability * orb value * 0.377) XP. Of course, this amount will be far less than its lifetime production would otherwise yield.
 
-- Broken bookshelves also have a 100% chance to drop 1 forgotten dust. This is affected by Fortune.  
+- As of v2.4.12, breaking infected bookshelves yields 1-2 forgotten dust. Infected enchanted bookshelves drop 2-8 forgotten dust, while infected archiver's bookshelves drop the most of all, ranging from 4-16 forgotten dust. Drops are also affected by Fortune.
 
 - Lastly, infected bookshelves can have their redstone sensitivity toggled by shift-right-clicking with a Staff of Attunement. Disabled bookshelves will not produce XP, infect adjacent bookshelves, or decay. The status of a bookshelf and its remaining lifetime can be queried by right-clicking with the [Staff of Attunement](https://github.com/terrarium-earth/Cognition/wiki/2-%E2%80%90-Basic-Items#staff-of-attunement).
 
